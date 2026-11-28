@@ -33,47 +33,8 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/Scenes/P18_LevelSelect_SCN_V002_RSS.unity
   - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level1_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level2_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level3_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level4_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level5_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level6_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level7_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level8_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level9_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level10_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level11_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level12_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level13_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level14_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level15_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level16_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level17_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level18_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level19_SCN_V001_RSS.unity
-  - m_enabled: 1
-    m_path: Assets/Scenes/puzzleLevels/P18_Level20_SCN_V001_RSS.unity
-  - m_enabled: 1
     m_path: Assets/Scenes/puzzleLevels/GameOnExpoDemoLevel.unity
+  m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:
     m_Settings:
@@ -148,10 +109,14 @@ MonoBehaviour:
     - line: '|   useOSAutorotation: 1'
     - line: '|   use32BitDisplayBuffer: 1'
     - line: '|   preserveFramebufferAlpha: 0'
+    - line: '|   adjustIOSFPSUsingThermalState: 1'
+    - line: '|   thermalStateSeriousIOSFPS: 30'
+    - line: '|   thermalStateCriticalIOSFPS: 15'
     - line: '|   disableDepthAndStencilBuffers: 0'
     - line: '|   androidStartInFullscreen: 1'
     - line: '|   androidRenderOutsideSafeArea: 1'
     - line: '|   androidUseSwappy: 1'
+    - line: '|   androidDisplayOptions: 1'
     - line: '|   androidBlitType: 0'
     - line: '|   androidResizeableActivity: 0'
     - line: '|   androidDefaultWindowWidth: 1920'
@@ -195,6 +160,7 @@ MonoBehaviour:
     - line: '|   xboxEnableGuest: 0'
     - line: '|   xboxEnablePIXSampling: 0'
     - line: '|   metalFramebufferOnly: 0'
+    - line: '|   metalUseMetalDisplayLink: 0'
     - line: '|   xboxOneResolution: 0'
     - line: '|   xboxOneSResolution: 0'
     - line: '|   xboxOneXResolution: 3'
@@ -215,6 +181,7 @@ MonoBehaviour:
     - line: '|   switchNVNMaxPublicSamplerIDCount: 0'
     - line: '|   switchMaxWorkerMultiple: 8'
     - line: '|   switchNVNGraphicsFirmwareMemory: 32'
+    - line: '|   switchGraphicsJobsSyncAfterKick: 1'
     - line: '|   vulkanNumSwapchainBuffers: 3'
     - line: '|   vulkanEnableSetSRGBWrite: 0'
     - line: '|   vulkanEnablePreTransform: 0'
@@ -223,7 +190,7 @@ MonoBehaviour:
     - line: '|   loadStoreDebugModeEnabled: 0'
     - line: '|   visionOSBundleVersion: 1.0'
     - line: '|   tvOSBundleVersion: 1.0'
-    - line: '|   bundleVersion: 0.20'
+    - line: '|   bundleVersion: 0.23.0'
     - line: '|   preloadedAssets:'
     - line: '|   - {fileID: 11400000, guid: ed7e84776d799de4b9b47f946a0f1801, type:
         2}'
@@ -259,9 +226,10 @@ MonoBehaviour:
     - line: '|     tvOS: 0'
     - line: '|   overrideDefaultApplicationIdentifier: 1'
     - line: '|   AndroidBundleVersionCode: 117'
-    - line: '|   AndroidMinSdkVersion: 23'
+    - line: '|   AndroidMinSdkVersion: 25'
     - line: '|   AndroidTargetSdkVersion: 35'
     - line: '|   AndroidPreferredInstallLocation: 0'
+    - line: '|   AndroidPreferredDataLocation: 1'
     - line: '|   aotOptions: '
     - line: '|   stripEngineCode: 0'
     - line: '|   iPhoneStrippingLevel: 0'
@@ -276,11 +244,11 @@ MonoBehaviour:
     - line: '|   VertexChannelCompressionMask: 4054'
     - line: '|   iPhoneSdkVersion: 988'
     - line: '|   iOSSimulatorArchitecture: 0'
-    - line: '|   iOSTargetOSVersionString: 13.0'
+    - line: '|   iOSTargetOSVersionString: 15.0'
     - line: '|   tvOSSdkVersion: 0'
     - line: '|   tvOSSimulatorArchitecture: 0'
     - line: '|   tvOSRequireExtendedGameController: 0'
-    - line: '|   tvOSTargetOSVersionString: 13.0'
+    - line: '|   tvOSTargetOSVersionString: 15.0'
     - line: '|   VisionOSSdkVersion: 0'
     - line: '|   VisionOSTargetOSVersionString: 1.0'
     - line: '|   uIPrerenderedIcon: 0'
@@ -350,6 +318,7 @@ MonoBehaviour:
     - line: '|   useCustomGradleSettingsTemplate: 0'
     - line: '|   useCustomProguardFile: 0'
     - line: '|   AndroidTargetArchitectures: 3'
+    - line: '|   AndroidAllowedArchitectures: -1'
     - line: '|   AndroidSplashScreenScale: 0'
     - line: '|   androidSplashScreen: {fileID: 2800000, guid: 5b013056df8b14f448b12da9990a30f2,
         type: 3}'
@@ -697,7 +666,7 @@ MonoBehaviour:
     - line: '|   locationUsageDescription: '
     - line: '|   microphoneUsageDescription: '
     - line: '|   bluetoothUsageDescription: '
-    - line: '|   macOSTargetOSVersion: 11.0'
+    - line: '|   macOSTargetOSVersion: 12.0'
     - line: '|   switchNMETAOverride: '
     - line: '|   switchNetLibKey: '
     - line: '|   switchSocketMemoryPoolSize: 6144'
@@ -946,12 +915,12 @@ MonoBehaviour:
     - line: '|   webGLMemoryLinearGrowthStep: 16'
     - line: '|   webGLMemoryGeometricGrowthStep: 0.2'
     - line: '|   webGLMemoryGeometricGrowthCap: 96'
-    - line: '|   webGLEnableWebGPU: 0'
     - line: '|   webGLPowerPreference: 2'
     - line: '|   webGLWebAssemblyTable: 0'
     - line: '|   webGLWebAssemblyBigInt: 0'
     - line: '|   webGLCloseOnQuit: 0'
     - line: '|   webWasm2023: 0'
+    - line: '|   webEnableSubmoduleStrippingCompatibility: 0'
     - line: '|   scriptingDefineSymbols:'
     - line: '|     Android: ENABLE_JSON_CATALOG;UNITY_POST_PROCESSING_STACK_V2'
     - line: '|     Bratwurst: UNITY_POST_PROCESSING_STACK_V2'
@@ -1113,6 +1082,9 @@ MonoBehaviour:
     - line: '|   insecureHttpOption: 0'
     - line: '|   androidVulkanDenyFilterList: []'
     - line: '|   androidVulkanAllowFilterList: []'
+    - line: '|   androidVulkanDeviceFilterListAsset: {instanceID: 0}'
+    - line: '|   d3d12DeviceFilterListAsset: {instanceID: 0}'
+    - line: '|   allowedHttpConnections: 3'
     - line: '| '
   references:
     version: 2
@@ -1131,6 +1103,9 @@ MonoBehaviour:
         m_ExplicitArrayBoundsChecks: 0
         m_CompressionType: 3
         m_InstallInBuildFolder: 0
+        m_InsightsSettingsContainer:
+          m_BuildProfileEngineDiagnosticsState: 2
+        m_AdaptivePerformanceEnabled: 0
         m_WindowsBuildAndRunDeployTarget: 0
         m_Architecture: 0
         m_CreateSolution: 0
