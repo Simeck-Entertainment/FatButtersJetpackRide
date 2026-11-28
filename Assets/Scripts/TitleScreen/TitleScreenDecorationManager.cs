@@ -10,6 +10,8 @@ public class TitleScreenDecorationManager : MonoBehaviour
     [System.NonSerialized] GameObject env;
     [SerializeField] Material[] SKYBOXES;
     [System.NonSerialized] Material skybox;
+    [SerializeField] Light envLight;
+    [SerializeField] Color[] skyboxColors;
     [SerializeField] Camera cam;
     [SerializeField] GameObject[] PLATFORMS;
     [System.NonSerialized] GameObject platform;
@@ -20,14 +22,21 @@ public class TitleScreenDecorationManager : MonoBehaviour
     private CollectibleData collectibleData => SaveManager.Instance.collectibleData;
     [SerializeField] GameObject[] skinObjs;
 
+
     private void Start()
     {
 
         //Help RNJesus along a little bit.
         Random.InitState(System.DateTime.Now.Millisecond);
 
+        //Skybox needs to be handled seperately because we're also driving a light.
+        skybox = Helper.getRandomItemFromArray(SKYBOXES); //old code. Remove when this works.
+        int skyboxNumber = Random.Range(0,skyboxColors.Length);
+        skybox = SKYBOXES[skyboxNumber];
+        envLight.color = skyboxColors[skyboxNumber];
+
         env = Helper.getRandomItemFromArray(ENVS);
-        skybox = Helper.getRandomItemFromArray(SKYBOXES);
+
         platform = Helper.getRandomItemFromArray(PLATFORMS);
         anim = Helper.getRandomItemFromArray(ANIMS);
 

@@ -75,6 +75,7 @@ Material:
     - _WaveNoiseStrength: 13
     - _WaveSharpness: 1
     - _WaveSpeed: 1.3
+    - _XRMotionVectorsPass: 1
     m_Colors:
     - Color_8e85f698c5c34ae8909cd7f57e40dc88: {r: 1, g: 1, b: 1, a: 0.7843137}
     - Color_fad54c46489b494b85e60428b698011d: {r: 0, g: 0.40784317, b: 0.6509804, a: 1}

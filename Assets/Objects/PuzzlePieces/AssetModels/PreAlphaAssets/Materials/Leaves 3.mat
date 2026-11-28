@@ -68,6 +68,7 @@ Material:
     - Vector1_f4346caac0c24533843067b1caa8641a_1: 0.99
     - _QueueControl: 0
     - _QueueOffset: 0
+    - _XRMotionVectorsPass: 1
     m_Colors:
     - Color_adc979e474cd4c52803b73073550b88e: {r: 0.1178054, g: 0.3962264, b: 0.013082955, a: 0}
     - Color_c4b6043ac1de492fb8bbd1482b723534: {r: 0.19984055, g: 0.7735849, b: 0, a: 0}
