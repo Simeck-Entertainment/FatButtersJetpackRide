@@ -10,7 +10,7 @@ public SBChasePlayerState(ScreamBubble screamBubble, ScreamBubbleStateMachine sc
 
     public override void enter(){
         PlayNewSound();
-
+        PlayAnim("SBAttack");
         base.enter();
     }
     public override void Update(){
@@ -21,10 +21,6 @@ public SBChasePlayerState(ScreamBubble screamBubble, ScreamBubbleStateMachine sc
     public override void FixedUpdate()
     {
         base.FixedUpdate();
-    }
-
-
-    void DetermineNextCoords(){
     }
 
     void PlayNewSound(){

@@ -9,10 +9,19 @@ public class SBNoticePlayerState : SBProvokedState
 
     }
     int timer;
-    int timerMax = 20;
+    int timerMax = 30;
 
+    int noticeAnimChoice;
     public override void enter(){
-        PlayNewSound();
+        noticeAnimChoice = Random.Range(0,screamBubble.noticeSounds.Length); //CHOOSE YOUR DESTINY
+
+        //Audio stuff
+        screamBubble.bubbleAudio.Stop();
+        screamBubble.bubbleAudio.clip = screamBubble.noticeSounds[noticeAnimChoice];
+        screamBubble.bubbleAudio.Play();
+
+        //Animation stuff
+        PlayAnim("SBNotice" + ((noticeAnimChoice+1).ToString()));
         base.enter();
     }
     public override void Update(){
@@ -30,15 +39,5 @@ public class SBNoticePlayerState : SBProvokedState
     public override void FixedUpdate()
     {
         base.FixedUpdate();
-    }
-
-
-    void DetermineNextCoords(){
-    }
-
-    void PlayNewSound(){
-        screamBubble.bubbleAudio.Stop();
-        screamBubble.bubbleAudio.clip = screamBubble.noticeSounds[Random.Range(0,screamBubble.noticeSounds.Length)];
-        screamBubble.bubbleAudio.Play();
     }
 }

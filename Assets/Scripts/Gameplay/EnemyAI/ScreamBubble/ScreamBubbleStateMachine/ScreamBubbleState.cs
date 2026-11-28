@@ -46,7 +46,7 @@ public class ScreamBubbleState
     }
     public virtual void PlayAnim(string animName)
     {
-        Debug.Log("Playing " + animName);
+        //Debug.Log("Playing " + animName);
         screamBubble.anim.Play("Base Layer." + animName, 0, 0.0f);
     }
     public virtual float GetAnimNormalizedTime()

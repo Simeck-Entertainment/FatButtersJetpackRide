@@ -12,7 +12,6 @@ public class ScreamBubble : HarmfulObject
     public bool targetAcquired;
     public GameObject target;
     [SerializeField] public AudioSource bubbleAudio;
-    [SerializeField] public AnimationClip[] idleAnims;
     [SerializeField] public AudioClip[] idleSounds;
     [SerializeField] public AudioClip AttackSound;
     [SerializeField] public AudioClip raspberrySound;
