@@ -20,7 +20,7 @@ public class RumbaWithKnife : MonoBehaviour{
     [SerializeField] public float wallDistanceTrigger;
     [SerializeField] public float calmSpeed;
     [SerializeField] public float madSpeed;
-    [System.NonSerialized] public float HP = 2.0f;
+    [SerializeField] public float HP = 2.0f;
     [System.NonSerialized] public float leftFacingRot = 270f;
     [System.NonSerialized] public float rightFacingRot = 90f;
     [System.NonSerialized] public float calmTurnFrameCountMax = 20;

@@ -38,7 +38,7 @@ public class RumbaCliffWallSensor : MonoBehaviour
     {
         if(Physics.Raycast(transform.position, transform.forward, out wallCheck, rumba.WanderDistance, wallLayerMask,QueryTriggerInteraction.Ignore)) //cast forward to look for wall.
         {
-
+            Debug.DrawRay(transform.position, transform.forward, Color.yellow);
             if(side == RumbaWithKnife.Direction.Left)
             {
                 rumba.wanderLeftMax = new Vector3(wallCheck.point.x, rumba.transform.position.y, 0.0f);
