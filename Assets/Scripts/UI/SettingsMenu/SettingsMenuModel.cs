@@ -192,6 +192,17 @@ public class SettingsMenuModel : Model
         Levels.Load(Levels.LevelSelect);
     }
 
+    public void ToDemoVideo()
+    {
+        collectibleData.HASBALL = false;
+        SaveManager.Instance.Save();
+
+        PauseUtility.Resume();
+
+        Levels.Load(Levels.GameOnTrailerLevel);
+    }
+
+
     private void Save()
     {
         SaveManager.Instance.Save();

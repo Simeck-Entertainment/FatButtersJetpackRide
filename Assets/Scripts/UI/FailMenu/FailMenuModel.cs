@@ -20,8 +20,14 @@ public class FailMenuModel : EndLevelMenuModel
         
         base.ToLevelSelect();
     }
-}
 
+
+    public override void ToDemoVideo()
+    {
+        collectibleData.BONES = collectibleData.BONES + NewBones;
+        base.ToDemoVideo();
+    }
+}
 public enum FailReason
 {
     OneHitKill,

@@ -603,14 +603,14 @@ MonoBehaviour:
   - {fileID: 2100000, guid: c494c335823f54b52b2e87e1b7a63a23, type: 2}
   envLight: {fileID: 5961691119430314521}
   skyboxColors:
-  - {r: 0, g: 0.62352943, b: 0.80392164, a: 0}
-  - {r: 0.5647059, g: 0.7176471, b: 0.73333335, a: 0}
+  - {r: 0.54400134, g: 0.8805448, b: 0.97735846, a: 0}
+  - {r: 0.7378782, g: 0.90716547, b: 0.9245283, a: 0}
   - {r: 0.9176471, g: 0.8000001, b: 0.79215693, a: 0}
   - {r: 0.77647066, g: 0.7686275, b: 0.82745105, a: 0}
   - {r: 0.8000001, g: 0.8000001, b: 0.8117648, a: 0}
-  - {r: 0.69803923, g: 0.69411767, b: 0.68235296, a: 0}
-  - {r: 0.5529412, g: 0.21568629, b: 0.15686275, a: 0}
-  - {r: 0.18431373, g: 0.23529413, b: 0.29803923, a: 0}
+  - {r: 0.8792453, g: 0.8780011, b: 0.8742684, a: 0}
+  - {r: 0.5698112, g: 0.39129946, b: 0.3601637, a: 0}
+  - {r: 0.37112844, g: 0.4398938, b: 0.5245282, a: 0}
   cam: {fileID: 6643396377398497018}
   PLATFORMS:
   - {fileID: 3835925449838074477}
@@ -865,7 +865,7 @@ Transform:
   m_GameObject: {fileID: 2008088181141090163}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.0000000018626465, w: 1}
-  m_LocalPosition: {x: 629, y: 315, z: 2}
+  m_LocalPosition: {x: 371, y: 315, z: 2}
   m_LocalScale: {x: 67.46046, y: 67.46046, z: 67.46046}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1174,14 +1174,14 @@ RectTransform:
   m_GameObject: {fileID: 2167609596247770190}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 25}
-  m_LocalScale: {x: 3.471099, y: 3.4710999, z: 3.4710999}
-  m_ConstrainProportionsScale: 1
+  m_LocalScale: {x: 2.4615297, y: 3.4710999, z: 3.4710999}
+  m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1020609854857001410}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -5, y: -382}
+  m_AnchoredPosition: {x: -4.9998, y: -382}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7855046987598750596
@@ -1212,7 +1212,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: f8b15eabe7db75f419437d42efeba6c0, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 5740c1307929630408ece2cd2b58e0da, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1565,7 +1565,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 696, y: -364}
+  m_AnchoredPosition: {x: 438, y: -364}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1014266023514471135
@@ -2080,15 +2080,15 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Made by\r\nRandy Simon\r\n\r\n\r\nFor Butters!\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nIn
     Memoriam\r\nSphinx Simon\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTank Spartacus Simon\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nRTG
-    Group:\r\nHatem Mehana\r\nLouay \r\n\r\nUI/UX Design:\r\nRandy Simon\r\nDrake
-    Poling\r\nBlue Makara\r\n\r\n3D Modelers:\r\nJano Martin\r\nRandy Simon\r\n\r\n\r\nTexture
-    Artists:\r\nJano Martin\r\nRandy Simon\r\nBlue Makara\r\n\r\n\r\nConcept Designers:\r\nRandy
-    Simon\r\nJano Martin\r\nBlue Makara\r\nRobert Volpe\r\n\r\nProgrammers:\r\nRandy
-    Simon\r\nDrake Poling\r\nSaika Kisami\r\nMichael Feng\r\n\r\nQuality Assurance
-    Engineer:\r\nTJay Cargle\r\n\r\nVoice Acting:\r\nRandy Simon\r\nButters Scotch
-    Simon\r\n\r\nSound Effects:\r\nDax Goren\r\nCrystal Stull\r\nMichael Rose\r\nRandy
-    Simon\r\n\r\nMarketing team:\r\nCharanda Wissink\r\nTifany Gonzalez\r\nBlue Makara\r\nMohammed
-    Alihasan\r\nCarl Mineck\r\n\r\nAdditional Assets:\r\nRobots a Cometh by Dan Lebowitz\r\nWarzone
+    Group:\r\nHatem Mehana\r\n\r\nUI/UX Design:\r\nRandy Simon\r\nDrake Poling\r\nBlue
+    Makara\r\n\r\n3D Modelers:\r\nJano Martin\r\nRandy Simon\r\n\r\n\r\nTexture Artists:\r\nJano
+    Martin\r\nRandy Simon\r\nBlue Makara\r\n\r\n\r\nConcept Designers:\r\nRandy Simon\r\nJano
+    Martin\r\nBlue Makara\r\nRobert Volpe\r\n\r\nProgrammers:\r\nRandy Simon\r\nDrake
+    Poling\r\nSaika Kisami\r\nMichael Feng\r\n\r\nQuality Assurance Engineer:\r\nTJay
+    Cargle\r\n\r\nVoice Acting:\r\nRandy Simon\r\nButters Scotch Simon\r\n\r\nSound
+    Effects:\r\nDax Goren\r\nCrystal Stull\r\nMichael Rose\r\nRandy Simon\r\n\r\nMarketing
+    team:\r\nCharanda Wissink\r\nTifany Gonzalez\r\nBlue Makara\r\nMohammed Alihasan\r\nCarl
+    Mineck\r\n\r\nAdditional Assets:\r\nRobots a Cometh by Dan Lebowitz\r\nWarzone
     by Anno Domini Beats\r\nWe Ride! by Reed Mathis\r\nFlying by Track Tribe\r\nLittle
     Sambas by Quincas Moreira\r\nLike it Loud by Dyalla\r\nThe Urban Groove by Hanu
     Dixit\r\nOld World Saga by Hanu Dixit\r\nDance of the Gypsies by Hanu Dixit\r\nSlipping
@@ -2096,12 +2096,12 @@ MonoBehaviour:
     for Solo Bass by John Patitucci\r\nWhen You're Not Looking by Jason Moore\r\nPrincess
     Butters sound by Pixabay\r\nJerry can model by abazibiz on Sketchfab\r\nTiara
     model by Que3D on Sketchfab\r\nLock graphic by Timplaru Emil\r\nPoodle model
-    by Yahoo Japan\r\nPub model by Michael on Creazilla\r\nTessellation shader by
-    NedMakesGames\r\nKitchen set by miska-tervo5\r\nIED by nicmacanimations on Sketchfab\r\nLava
-    Texture by Katsukagi on 3dTextures\r\nCrashed spaceship by osmosikum on Sketchfab\r\nFerret
-    by omarflor on Turbosquid\r\nsmoke poof by Freepik\r\n\r\nToolset:\r\nUnity 6000\r\nAutodesk
-    Maya 2026\r\nArmorpaint\r\nArmorlab\r\nClip Studio Paint\r\nAdobe Creative Suite\r\ntextures.com\r\n\r\nThanks
-    to my volunteer testers!\r\nJosh Simon\r\nCarl Mineck\r\nDan Snyder\r\nBlue Makara\r\n\r\nThis
+    by Yahoo Japan\r\nTessellation shader by NedMakesGames\r\nKitchen set by miska-tervo5\r\nIED
+    by nicmacanimations on Sketchfab\r\nLava Texture by Katsukagi on 3dTextures\r\nCrashed
+    spaceship by osmosikum on Sketchfab\r\nFerret by omarflor on Turbosquid\r\nsmoke
+    poof by Freepik\r\n\r\nToolset:\r\nUnity 6000\r\nAutodesk Maya 2026\r\nArmorpaint\r\nArmorlab\r\nClip
+    Studio Paint\r\nAdobe Creative Suite\r\ntextures.com\r\n\r\nThanks to my volunteer
+    testers!\r\nJosh Simon\r\nCarl Mineck\r\nDan Snyder\r\nBlue Makara\r\n\r\nThis
     is Simeck Entertainment's first \r\npublished game, and I did not start \r\nproduction
     with the intent of getting this \r\nfar. Some credits may have fallen through
     \r\nthe cracks.\r\nPlease let me know if I missed you."
@@ -2232,13 +2232,13 @@ Light:
   serializedVersion: 12
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 1
+  m_Intensity: 50
   m_Range: 10
-  m_SpotAngle: 30
+  m_SpotAngle: 61.85591
   m_InnerSpotAngle: 21.80208
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
-    m_Type: 0
+    m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
@@ -3573,7 +3573,7 @@ Transform:
   m_GameObject: {fileID: 6518200981617468518}
   serializedVersion: 2
   m_LocalRotation: {x: 0.42079145, y: -0.37829503, z: 0.03925268, w: 0.82358164}
-  m_LocalPosition: {x: -226.33202, y: 2.687692, z: -45.772644}
+  m_LocalPosition: {x: 0, y: 3.84, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3590,7 +3590,7 @@ Light:
   serializedVersion: 12
   m_Type: 1
   m_Color: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
-  m_Intensity: 1
+  m_Intensity: 2
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -4717,7 +4717,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8506192532731252890}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: -0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4725,7 +4725,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 644, y: -439}
+  m_AnchoredPosition: {x: 386, y: -458}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3243253121962888893
@@ -5215,13 +5215,13 @@ Light:
   serializedVersion: 12
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 1
+  m_Intensity: 1000
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
-    m_Type: 0
+    m_Type: 1
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1

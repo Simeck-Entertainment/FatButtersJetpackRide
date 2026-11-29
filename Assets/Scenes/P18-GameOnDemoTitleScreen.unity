@@ -131,101 +131,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: Title Screen Elements
       objectReference: {fileID: 0}
-    - target: {fileID: 696703315267831519, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 438
-      objectReference: {fileID: 0}
-    - target: {fileID: 696703315267831519, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -364
-      objectReference: {fileID: 0}
     - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: skyboxColors.Array.data[0].b
-      value: 0.97735846
-      objectReference: {fileID: 0}
-    - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: skyboxColors.Array.data[0].g
-      value: 0.8805448
-      objectReference: {fileID: 0}
-    - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: skyboxColors.Array.data[0].r
-      value: 0.54400134
-      objectReference: {fileID: 0}
-    - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: skyboxColors.Array.data[1].b
-      value: 0.9245283
-      objectReference: {fileID: 0}
-    - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: skyboxColors.Array.data[1].g
-      value: 0.90716547
-      objectReference: {fileID: 0}
-    - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: skyboxColors.Array.data[1].r
-      value: 0.7378782
-      objectReference: {fileID: 0}
-    - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: skyboxColors.Array.data[5].b
-      value: 0.8742684
-      objectReference: {fileID: 0}
-    - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: skyboxColors.Array.data[5].g
-      value: 0.8780011
-      objectReference: {fileID: 0}
-    - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: skyboxColors.Array.data[5].r
-      value: 0.8792453
-      objectReference: {fileID: 0}
-    - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: skyboxColors.Array.data[6].b
-      value: 0.3601637
-      objectReference: {fileID: 0}
-    - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: skyboxColors.Array.data[6].g
-      value: 0.39129946
-      objectReference: {fileID: 0}
-    - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: skyboxColors.Array.data[6].r
-      value: 0.5698112
-      objectReference: {fileID: 0}
-    - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: skyboxColors.Array.data[7].b
-      value: 0.5245282
-      objectReference: {fileID: 0}
-    - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: skyboxColors.Array.data[7].g
-      value: 0.4398938
-      objectReference: {fileID: 0}
-    - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: skyboxColors.Array.data[7].r
-      value: 0.37112844
-      objectReference: {fileID: 0}
-    - target: {fileID: 1137056879538825257, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1137056879538825257, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 3.84
-      objectReference: {fileID: 0}
-    - target: {fileID: 1137056879538825257, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
+      propertyPath: OverrideInt
+      value: 355
       objectReference: {fileID: 0}
     - target: {fileID: 2424524501835421421, guid: fb73d9abafe51714e864792c07574e52, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: GoToDemoLevel
-      objectReference: {fileID: 0}
-    - target: {fileID: 2813401814513541906, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 2.4615297
-      objectReference: {fileID: 0}
-    - target: {fileID: 2813401814513541906, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: -4.9998
-      objectReference: {fileID: 0}
-    - target: {fileID: 2813401814513541906, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_ConstrainProportionsScale
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2913184325192576933, guid: fb73d9abafe51714e864792c07574e52, type: 3}
       propertyPath: m_LocalPosition.x
@@ -267,18 +179,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3529964008743410606, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3529964008743410606, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 386
-      objectReference: {fileID: 0}
-    - target: {fileID: 3529964008743410606, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -458
-      objectReference: {fileID: 0}
     - target: {fileID: 3639204930316333290, guid: fb73d9abafe51714e864792c07574e52, type: 3}
       propertyPath: m_LocalPosition.z
       value: -0
@@ -291,10 +191,6 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -47
       objectReference: {fileID: 0}
-    - target: {fileID: 3857164444750431143, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 371
-      objectReference: {fileID: 0}
     - target: {fileID: 3970037768147115868, guid: fb73d9abafe51714e864792c07574e52, type: 3}
       propertyPath: MoTDCanvas
       value: 
@@ -303,76 +199,13 @@ PrefabInstance:
       propertyPath: updateText
       value: 
       objectReference: {fileID: 0}
-    - target: {fileID: 4741228341976130055, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_IsActive
+    - target: {fileID: 4391817210345573630, guid: fb73d9abafe51714e864792c07574e52, type: 3}
+      propertyPath: isDemo
       value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4929096461256939514, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_text
-      value: "Made by\r\nRandy Simon\r\n\r\n\r\nFor Butters!\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nIn
-        Memoriam\r\nSphinx Simon\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTank Spartacus Simon\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nRTG
-        Group:\r\nHatem Mehana\r\n\r\nUI/UX Design:\r\nRandy Simon\r\nDrake Poling\r\nBlue
-        Makara\r\n\r\n3D Modelers:\r\nJano Martin\r\nRandy Simon\r\n\r\n\r\nTexture
-        Artists:\r\nJano Martin\r\nRandy Simon\r\nBlue Makara\r\n\r\n\r\nConcept
-        Designers:\r\nRandy Simon\r\nJano Martin\r\nBlue Makara\r\nRobert Volpe\r\n\r\nProgrammers:\r\nRandy
-        Simon\r\nDrake Poling\r\nSaika Kisami\r\nMichael Feng\r\n\r\nQuality Assurance
-        Engineer:\r\nTJay Cargle\r\n\r\nVoice Acting:\r\nRandy Simon\r\nButters Scotch
-        Simon\r\n\r\nSound Effects:\r\nDax Goren\r\nCrystal Stull\r\nMichael Rose\r\nRandy
-        Simon\r\n\r\nMarketing team:\r\nCharanda Wissink\r\nTifany Gonzalez\r\nBlue
-        Makara\r\nMohammed Alihasan\r\nCarl Mineck\r\n\r\nAdditional Assets:\r\nRobots
-        a Cometh by Dan Lebowitz\r\nWarzone by Anno Domini Beats\r\nWe Ride! by Reed
-        Mathis\r\nFlying by Track Tribe\r\nLittle Sambas by Quincas Moreira\r\nLike
-        it Loud by Dyalla\r\nThe Urban Groove by Hanu Dixit\r\nOld World Saga by
-        Hanu Dixit\r\nDance of the Gypsies by Hanu Dixit\r\nSlipping Away by Dyalla\r\nRingside
-        by Dyalla\r\nSweet Math by Mini Vandals\r\nMinor Lament for Solo Bass by
-        John Patitucci\r\nWhen You're Not Looking by Jason Moore\r\nPrincess Butters
-        sound by Pixabay\r\nJerry can model by abazibiz on Sketchfab\r\nTiara model
-        by Que3D on Sketchfab\r\nLock graphic by Timplaru Emil\r\nPoodle model by
-        Yahoo Japan\r\nTessellation shader by NedMakesGames\r\nKitchen set by miska-tervo5\r\nIED
-        by nicmacanimations on Sketchfab\r\nLava Texture by Katsukagi on 3dTextures\r\nCrashed
-        spaceship by osmosikum on Sketchfab\r\nFerret by omarflor on Turbosquid\r\nsmoke
-        poof by Freepik\r\n\r\nToolset:\r\nUnity 6000\r\nAutodesk Maya 2026\r\nArmorpaint\r\nArmorlab\r\nClip
-        Studio Paint\r\nAdobe Creative Suite\r\ntextures.com\r\n\r\nThanks to my
-        volunteer testers!\r\nJosh Simon\r\nCarl Mineck\r\nDan Snyder\r\nBlue Makara\r\n\r\nThis
-        is Simeck Entertainment's first \r\npublished game, and I did not start \r\nproduction
-        with the intent of getting this \r\nfar. Some credits may have fallen through
-        \r\nthe cracks.\r\nPlease let me know if I missed you."
-      objectReference: {fileID: 0}
-    - target: {fileID: 5961691119430314521, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_Intensity
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 7653445245093908365, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_Intensity
-      value: 1000
-      objectReference: {fileID: 0}
-    - target: {fileID: 7653445245093908365, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_Shadows.m_Type
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7695841073998699296, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_Intensity
-      value: 50
-      objectReference: {fileID: 0}
-    - target: {fileID: 7695841073998699296, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_SpotAngle
-      value: 61.85591
-      objectReference: {fileID: 0}
-    - target: {fileID: 7695841073998699296, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_Shadows.m_Type
-      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8221783681832803849, guid: fb73d9abafe51714e864792c07574e52, type: 3}
       propertyPath: m_IsActive
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8293017365335594584, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 5740c1307929630408ece2cd2b58e0da, type: 3}
-    - target: {fileID: 8506192532731252890, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:

@@ -7,4 +7,10 @@ public class SuccessMenuModel : EndLevelMenuModel
         
         base.ToLevelSelect();
     }
+
+    public override void ToDemoVideo()
+    {
+        collectibleData.BONES = collectibleData.BONES + NewBones;
+        base.ToDemoVideo();
+    }
 }
