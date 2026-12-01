@@ -1,6 +1,5 @@
 using UnityEngine;
 using TMPro;
-using UnityEditor.Build.Profile;
 
 public class VersionInfo : MonoBehaviour
 {

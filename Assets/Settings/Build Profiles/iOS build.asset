@@ -71,7 +71,7 @@ MonoBehaviour:
     - line: '|     width: 1'
     - line: '|     height: 1'
     - line: '|   m_SplashScreenLogos:'
-    - line: '|   - logo: {fileID: 21300000, guid: e5d39474f50abe142b5867733b978ea0,
+    - line: '|   - logo: {fileID: 21300000, guid: 02dc8631f6c58134c8b3cf24017dbea3,
         type: 3}'
     - line: '|     duration: 3'
     - line: '|   - logo: {fileID: 10404, guid: 0000000000000000f000000000000000,
@@ -185,7 +185,7 @@ MonoBehaviour:
     - line: '|   loadStoreDebugModeEnabled: 0'
     - line: '|   visionOSBundleVersion: 1.0'
     - line: '|   tvOSBundleVersion: 1.0'
-    - line: '|   bundleVersion: 0.24.0'
+    - line: '|   bundleVersion: 0.24.1'
     - line: '|   preloadedAssets:'
     - line: '|   - {fileID: 11400000, guid: ed7e84776d799de4b9b47f946a0f1801, type:
         2}'
