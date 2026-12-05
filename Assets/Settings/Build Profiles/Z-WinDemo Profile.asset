@@ -916,7 +916,7 @@ MonoBehaviour:
     - line: '|   webWasm2023: 0'
     - line: '|   webEnableSubmoduleStrippingCompatibility: 0'
     - line: '|   scriptingDefineSymbols:'
-    - line: '|     Android: ENABLE_JSON_CATALOG;UNITY_POST_PROCESSING_STACK_V2'
+    - line: '|     Android: ENABLE_JSON_CATALOG;UNITY_POST_PROCESSING_STACK_V2;STEAMWORKS_NET'
     - line: '|     Bratwurst: UNITY_POST_PROCESSING_STACK_V2'
     - line: '|     EmbeddedLinux: ENABLE_JSON_CATALOG;UNITY_POST_PROCESSING_STACK_V2'
     - line: '|     GameCoreScarlett: UNITY_POST_PROCESSING_STACK_V2'

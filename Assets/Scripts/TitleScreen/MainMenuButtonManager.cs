@@ -112,4 +112,9 @@ public class MainMenuButtonManager : MainMenuCommonData
     {
         Levels.Load(Levels.GameOnTrailerLevel);
     }
+    public void OkByeNow()
+    {
+        Application.Quit();
+    }
+
 }

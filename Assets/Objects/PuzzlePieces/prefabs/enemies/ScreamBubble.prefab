@@ -340,6 +340,9 @@ PrefabInstance:
       addedObject: {fileID: 1039834199191625722}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9f2f4a12cc2ca8408f8fc04aa97bc6e, type: 3}
       insertIndex: -1
+      addedObject: {fileID: 8676499941291442566}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f9f2f4a12cc2ca8408f8fc04aa97bc6e, type: 3}
+      insertIndex: -1
       addedObject: {fileID: 6302627792613813373}
     - targetCorrespondingSourceObject: {fileID: -1465818179920590784, guid: f9f2f4a12cc2ca8408f8fc04aa97bc6e, type: 3}
       insertIndex: -1
@@ -921,6 +924,18 @@ MonoBehaviour:
   damageOnCollision: 1
   damageOnTrigger: 0
   PlayerCollisionDetected: 0
+--- !u!114 &8676499941291442566
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5985366864060189096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e7ca74a3fbbef046bd369521618bbdb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScreamBubbleZtickToZero
 --- !u!136 &6302627792613813373
 CapsuleCollider:
   m_ObjectHideFlags: 0

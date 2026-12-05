@@ -26,4 +26,4 @@ MonoBehaviour:
   PauseMenuBanners: 0
   InterstitialToggle: 0
   InterstitialFrequency: 3
-  BoneDoublerToggle: 1
+  BoneDoublerToggle: 0
