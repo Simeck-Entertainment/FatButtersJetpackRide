@@ -147,10 +147,10 @@ Rigidbody:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1648858350054200737}
-  serializedVersion: 4
+  serializedVersion: 5
   m_Mass: 1
-  m_Drag: 0.82
-  m_AngularDrag: 1
+  m_LinearDamping: 0.82
+  m_AngularDamping: 1
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -288,6 +288,7 @@ MonoBehaviour:
       m_Action: K Bthrust
       m_Flags: 0
     m_Flags: 0
+    m_Priority: 0
   KBCWAction:
     m_Name: KBCW
     m_Type: 0
@@ -305,6 +306,7 @@ MonoBehaviour:
       m_Action: KBCW
       m_Flags: 0
     m_Flags: 0
+    m_Priority: 0
   KBCCWAction:
     m_Name: KBCCW
     m_Type: 0
@@ -322,6 +324,7 @@ MonoBehaviour:
       m_Action: KBCCW
       m_Flags: 0
     m_Flags: 0
+    m_Priority: 0
   KBBoostAction:
     m_Name: KB Boost
     m_Type: 0
@@ -339,6 +342,7 @@ MonoBehaviour:
       m_Action: KB Boost
       m_Flags: 0
     m_Flags: 0
+    m_Priority: 0
   TriggerActivationMinimum: 0.25
   JoystickActivationMinimum: 0.25
   GPAimVal: 0
@@ -369,6 +373,7 @@ MonoBehaviour:
       m_Action: GP Thrust
       m_Flags: 0
     m_Flags: 0
+    m_Priority: 0
   GPAimAction:
     m_Name: GP Aim
     m_Type: 0
@@ -386,6 +391,7 @@ MonoBehaviour:
       m_Action: GP Aim
       m_Flags: 0
     m_Flags: 0
+    m_Priority: 0
   GPBoostAction:
     m_Name: GP Boost
     m_Type: 0
@@ -403,6 +409,7 @@ MonoBehaviour:
       m_Action: GP Boost
       m_Flags: 0
     m_Flags: 0
+    m_Priority: 0
   OnScreenControlsEnabled: 0
   OSCAimAngle: 0
   OSAccelSensitivity: 20
@@ -428,6 +435,7 @@ MonoBehaviour:
       m_Action: O Sthrust
       m_Flags: 0
     m_Flags: 0
+    m_Priority: 0
   OSCWAction:
     m_Name: OSCW
     m_Type: 0
@@ -445,6 +453,7 @@ MonoBehaviour:
       m_Action: OSCW
       m_Flags: 0
     m_Flags: 0
+    m_Priority: 0
   OSCCWAction:
     m_Name: OSCCW
     m_Type: 0
@@ -462,6 +471,7 @@ MonoBehaviour:
       m_Action: OSCCW
       m_Flags: 0
     m_Flags: 0
+    m_Priority: 0
   OSBoostAction:
     m_Name: OS Boost
     m_Type: 0
@@ -479,6 +489,7 @@ MonoBehaviour:
       m_Action: OS Boost
       m_Flags: 0
     m_Flags: 0
+    m_Priority: 0
   GoThrust: 0
   GoCw: 0
   GoCcw: 0
@@ -971,7 +982,7 @@ PositionConstraint:
   serializedVersion: 2
   m_Weight: 1
   m_TranslationAtRest: {x: 0, y: 0, z: 0}
-  m_TranslationOffset: {x: 0, y: -0.251229, z: 0.10953331}
+  m_TranslationOffset: {x: 0, y: -0.25122905, z: 0.1095276}
   m_AffectTranslationX: 1
   m_AffectTranslationY: 1
   m_AffectTranslationZ: 1
@@ -1007,7 +1018,7 @@ Transform:
   m_GameObject: {fileID: 2122784116121297188}
   serializedVersion: 2
   m_LocalRotation: {x: 0.00000012472051, y: -0.00000016815066, z: -0.1736477, w: 0.9848079}
-  m_LocalPosition: {x: 1.1500006, y: 0.55, z: 0.00000019074417}
+  m_LocalPosition: {x: 1.1499939, y: 0.54999995, z: 0.00000019074417}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1104,14 +1115,14 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2943673899283625944}
   m_Enabled: 1
-  serializedVersion: 11
+  serializedVersion: 12
   m_Type: 2
   m_Color: {r: 1, g: 0.8576898, b: 0, a: 1}
   m_Intensity: 0
   m_Range: 20
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
-  m_CookieSize: 10
+  m_CookieSize2D: {x: 10, y: 10}
   m_Shadows:
     m_Type: 0
     m_Resolution: -1
@@ -1173,17 +1184,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Version: 3
   m_UsePipelineSettings: 1
   m_AdditionalLightsShadowResolutionTier: 2
-  m_LightLayerMask: 1
-  m_RenderingLayers: 1
   m_CustomShadowLayers: 0
-  m_ShadowLayerMask: 1
-  m_ShadowRenderingLayers: 1
   m_LightCookieSize: {x: 1, y: 1}
   m_LightCookieOffset: {x: 0, y: 0}
   m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1 &3012294477403970364
 GameObject:
   m_ObjectHideFlags: 0
@@ -1210,7 +1227,7 @@ Transform:
   m_GameObject: {fileID: 3012294477403970364}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.00000002421439, y: 0, z: 0}
+  m_LocalPosition: {x: -0.00000002421439, y: 0.000000059604645, z: -0.0000051837415}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1357,7 +1374,7 @@ Transform:
   m_GameObject: {fileID: 3982533551630474551}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.7885982, y: 0, z: 0}
+  m_LocalPosition: {x: 0.7885982, y: 0.000000059604645, z: -0.0000051837415}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1574,7 +1591,7 @@ Transform:
   m_GameObject: {fileID: 4979743622017215804}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.78859824, y: 0, z: 0}
+  m_LocalPosition: {x: -0.78859824, y: 0.000000059604645, z: -0.0000051837415}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1904,6 +1921,8 @@ MeshRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -1925,9 +1944,11 @@ MeshRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!65 &6881990461962684481
 BoxCollider:
@@ -3589,6 +3610,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4115982950031078403, guid: 1befcb54278689d47a09695c2c0e7e3c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a057bc8cf19c3f44a9ab7430f16a4215, type: 2}
     - target: {fileID: 4133609397199848114, guid: 1befcb54278689d47a09695c2c0e7e3c, type: 3}
       propertyPath: m_Layer
       value: 13

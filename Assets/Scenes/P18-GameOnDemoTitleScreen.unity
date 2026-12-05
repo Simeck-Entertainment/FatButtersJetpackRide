@@ -131,14 +131,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Title Screen Elements
       objectReference: {fileID: 0}
-    - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: OverrideInt
-      value: 355
-      objectReference: {fileID: 0}
-    - target: {fileID: 1053330710021309086, guid: fb73d9abafe51714e864792c07574e52, type: 3}
-      propertyPath: DateIntOverride
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 2424524501835421421, guid: fb73d9abafe51714e864792c07574e52, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: GoToDemoLevel

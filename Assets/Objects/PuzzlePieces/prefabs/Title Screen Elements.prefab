@@ -655,7 +655,7 @@ MonoBehaviour:
   - {fileID: 863755095523011622}
   - {fileID: 863755095523011622}
   DateIntOverride: 0
-  OverrideInt: 0
+  OverrideInt: 1
 --- !u!1 &1727441112272046483
 GameObject:
   m_ObjectHideFlags: 0

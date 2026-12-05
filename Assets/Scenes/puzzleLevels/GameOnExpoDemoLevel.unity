@@ -56160,7 +56160,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a83d2f7ae04ab6f4f99b0d85377be998, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  serializedBakingSet: {fileID: 11400000, guid: b074c741c81eaac478fb88ddf44df597, type: 2}
+  serializedBakingSet: {fileID: 0}
   sceneGUID: 4fa85f8cd0a451c4a96f487e9302b245
   obsoleteAsset: {fileID: 0}
   obsoleteCellSharedDataAsset: {fileID: 0}
@@ -229785,7 +229785,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1314867065120894975, guid: 188486444e5e34b4e8ab508daf70b989, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 7.094813
+      value: 6.925
       objectReference: {fileID: 0}
     - target: {fileID: 1314867065120894975, guid: 188486444e5e34b4e8ab508daf70b989, type: 3}
       propertyPath: m_LocalRotation.w
