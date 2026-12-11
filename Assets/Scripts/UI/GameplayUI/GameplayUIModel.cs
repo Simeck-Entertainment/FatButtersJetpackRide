@@ -10,6 +10,8 @@ public class GameplayUIModel : Model
     private float currentHurtDuration;
 
     private CollectibleData collectibleData => SaveManager.Instance.collectibleData;
+    public bool demoMode => SaveManager.Instance.demoMode;
+    public bool demoModeBeaten = false;
 
     private GameplayUIState _uiState;
     public GameplayUIState UIState
@@ -87,6 +89,11 @@ public class GameplayUIModel : Model
         get
         {
             // We'll refresh this each time we change UIState
+
+            if(demoMode)
+            {
+                return false;
+            }
             return collectibleData.CorgiSenseEnabled;
         }
     }

@@ -13286,6 +13286,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Permanent GameObjects
       objectReference: {fileID: 0}
+    - target: {fileID: 7714855528621742734, guid: 9ab5ae76cc4e622468e02d1b234df5df, type: 3}
+      propertyPath: demoMode
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7891726891908269700, guid: 9ab5ae76cc4e622468e02d1b234df5df, type: 3}
       propertyPath: m_LocalPosition.x
       value: -362.36725
@@ -40273,6 +40277,10 @@ PrefabInstance:
     - target: {fileID: 751281557860654251, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -195
+      objectReference: {fileID: 0}
+    - target: {fileID: 830729898375086784, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
+      propertyPath: m_Size
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 854876182977131745, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
       propertyPath: m_AnchorMax.y

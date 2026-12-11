@@ -13,7 +13,15 @@ public class CollectibleCounterModel : Model
     [SerializeField] private EditorLocalTransform corgiSenseArrowTransform;
     [Header("Type-specfic vars go here")]
     [SerializeField] private Transform enemyHolder;
-
+    [SerializeField] private bool TriggerFinish = false;
+    private void Update()
+    {
+        if(TriggerFinish)
+        {
+            CollectiblesCompleted();
+            TriggerFinish = false;
+        };
+    }
     private int _totalBones;
     public int TotalBones
     {
@@ -150,6 +158,7 @@ public class CollectibleCounterModel : Model
         {
             obj.SetActive(true);
         }
+        player.UI.gameObject.GetComponent<GameplayUIModel>().demoModeBeaten = true;
     }
 
     private int CountObj(string tag)
