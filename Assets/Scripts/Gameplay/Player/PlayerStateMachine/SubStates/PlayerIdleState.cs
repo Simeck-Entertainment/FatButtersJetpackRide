@@ -39,10 +39,17 @@ public class PlayerIdleState : PlayerAliveState
         }
 
         base.FixedUpdate();
-        if (player.input.GoThrust)
+        if (player.input.GoThrust && player.TouchingGround)
         {
+            // Ground + thrust = jump. Enter JumpState for the ground wind-up sequence.
+            player.stateMachine.changeState(player.playerJumpState);
+        }
+        else if (player.input.GoThrust && !player.TouchingGround)
+        {
+            // Air + thrust = jetpack only. Skip the jump and go straight to ThrustState.
             player.stateMachine.changeState(player.playerThrustState);
         }
+
         if (GetNormalizedTime() >= 0.99f)
         {
             PlayAnim(idleAnims[Random.Range(0, 2)]);

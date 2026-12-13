@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class PlayerState
@@ -62,12 +63,18 @@ public class PlayerState
         player.sfx.clip = clip;
         player.sfx.Play();
     }
-    public string GetCurrentAnimName()
+    public bool IsThisTheCurrentAnimName(string nameToCheck)
     {
-        if (player.anim.GetCurrentAnimatorClipInfo(0).Length > 0){
-            return player.anim.GetCurrentAnimatorClipInfo(0)[0].clip.name;
-        } else {
-            return "";
-        }
+        return player.anim.GetCurrentAnimatorStateInfo(0).IsName(nameToCheck);
     }
+    public bool IsCurrentLoopedAnimComplete()
+    {
+        return player.anim.GetCurrentAnimatorStateInfo(0).normalizedTime >= 1.0f;
+    }
+    public string GetCurrentAnimName()
+{
+    // fallback: return the state short name as a string if needed
+    var info = player.anim.GetCurrentAnimatorStateInfo(0);
+    return info.IsName("") ? "" : info.shortNameHash.ToString();
+}
 }

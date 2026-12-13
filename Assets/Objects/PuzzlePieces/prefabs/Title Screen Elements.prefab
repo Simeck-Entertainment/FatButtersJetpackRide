@@ -5352,16 +5352,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8823556304251252446}
-  m_LocalRotation: {x: -0.039364293, y: 0.039740052, z: -0.010039741, w: 0.9983839}
-  m_LocalPosition: {x: 0, y: 0, z: 1469.5656}
-  m_LocalScale: {x: 0.44740164, y: 0.25594658, z: 1.0834281}
+  m_LocalRotation: {x: -0.027535778, y: 0.034885224, z: -0.023081623, w: 0.9987453}
+  m_LocalPosition: {x: 0, y: 0, z: 1383.9965}
+  m_LocalScale: {x: 1.250935, y: 0.71562666, z: 3.0292652}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 907167247887995893}
   m_LocalEulerAnglesHint: {x: -5.54, y: -40.676, z: 1.648}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1770.5048, y: -1020.76843}
+  m_AnchoredPosition: {x: 1795, y: -798}
   m_SizeDelta: {x: 1000, y: 1000}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2405343324376895214
@@ -5468,12 +5468,12 @@ ParentConstraint:
   m_Enabled: 1
   serializedVersion: 2
   m_Weight: 1
-  m_TranslationAtRest: {x: -972.9994, y: -754.0001, z: 608.0009}
-  m_RotationAtRest: {x: -5.5395637, y: -40.67595, z: 1.648314}
+  m_TranslationAtRest: {x: 1795, y: -798, z: 1384}
+  m_RotationAtRest: {x: -3.060593, y: 4.0746074, z: -2.7567089}
   m_TranslationOffsets:
-  - {x: -0.035125732, y: 0.4899718, z: -0.08731842}
+  - {x: -0.000061035156, y: 0.8989123, z: -0.21567535}
   m_RotationOffsets:
-  - {x: -1.4259413, y: 0.46661612, z: 1.4540595}
+  - {x: 0, y: 0, z: 0}
   m_AffectTranslationX: 1
   m_AffectTranslationY: 1
   m_AffectTranslationZ: 1

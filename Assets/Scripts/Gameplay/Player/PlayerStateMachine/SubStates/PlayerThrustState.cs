@@ -6,19 +6,13 @@ public class PlayerThrustState : PlayerAliveState
 
     public PlayerThrustState(Player player, PlayerStateMachine playerStateMachine) : base(player, playerStateMachine)
     {
-
     }
-    float jumpTimerMax = 3f;
-    int stateAge;
+
+    private int stateAge;
+
     public override void enter()
     {
-        if (player.CanJump)
-        {
-            StartJumpSequence();
-            player.input.DisableInput(); //The player can't stop a jump when winding up for a jump.
-            PlayAnim("JumpStart");
-        }
-
+        // If thrust input is released or jetpack can't be activated, fall immediately.
         if (!player.input.GoThrust || !player.JetpackActivationPossible)
         {
             player.stateMachine.changeState(player.playerFallState);
@@ -26,13 +20,8 @@ public class PlayerThrustState : PlayerAliveState
 
         stateAge = 0;
         thrusterVolumeCounter = 0f;
-        if (!player.IsGrounded)
-        {
-            PlayAnim("midAirLaunch");
-            player.IsJumping = false;
-        }
         StartNewGrr();
-        ActivateGravyBoat(); //For the thanksgiving skin
+        ActivateGravyBoat(); // For the Thanksgiving skin
         base.enter();
     }
 
@@ -40,20 +29,18 @@ public class PlayerThrustState : PlayerAliveState
     {
         base.Update();
     }
+
     public override void FixedUpdate()
     {
         stateAge++;
-        if (player.IsJumping && stateAge == 10) //10 frames is the jump delay. If you want to change this number,
-                                                //Be sure to adjust the animation accordingly.
-        {
-            player.input.EnableInput(); //re-enable the input after the jump takes off.
-            RunJump();
-        }
+
+        // Reset fuel recharge counter during thrust.
         player.ResetRechargeCounter();
-        // Handle boost logic within the state machine
+
+        // Handle boost logic within the state machine.
         bool isBoosting = player.input.GoBoost && player.Fuel > 0f;
-        
-        // Apply boost thrust modifier (preserves upgrades)
+
+        // Apply boost thrust modifier (preserves upgrades).
         if (isBoosting)
         {
             player.thrust = player.baseThrustWithUpgrades + 12.5f;
@@ -62,7 +49,8 @@ public class PlayerThrustState : PlayerAliveState
         {
             player.thrust = player.baseThrustWithUpgrades;
         }
-        
+
+        // Start thruster VFX once wind-up is complete (frame 3).
         if (stateAge == 3)
         {
             if (player.input.GoThrust)
@@ -70,6 +58,8 @@ public class PlayerThrustState : PlayerAliveState
                 player.vfx.StartPrimaryThrusters();
             }
         }
+
+        // Apply jetpack thrust after frame 3.
         if (stateAge >= 3)
         {
             if (player.input.GoThrust)
@@ -82,23 +72,20 @@ public class PlayerThrustState : PlayerAliveState
 
         UpdateTargetRotation(360);
 
+        // If thrust input is released, jetpack can't activate, or fuel runs out — fall.
         if (!player.input.GoThrust || !player.JetpackActivationPossible || player.Fuel < 0.0f)
         {
+            PlayAnim("fall");
             player.stateMachine.changeState(player.playerFallState);
         }
-        if (stateAge == 19)
-        {
-            // If you hold the thrust input longer than this, it's no longer considered a jump.
-            // NOTE: If this duration is longer than the JumpStart animation,
-            // then we'll automatically transition to the JumpAir animation before we make this check
-            // Currently the duration of this animation is about 20 fixed updates.
-            player.IsJumping = false;
-        }
+
+        // After a long hold in this state, switch to AirIdle animation.
         if (stateAge == 60)
         {
             PlayAnim("AirIdle");
         }
-        if(GetGrrProgress() == 0.0f | GetGrrProgress() >= 1.0f)
+
+        if (GetGrrProgress() == 0.0f || GetGrrProgress() >= 1.0f)
         {
             StartNewGrr();
         }
@@ -109,19 +96,10 @@ public class PlayerThrustState : PlayerAliveState
     public override void exit()
     {
         player.input.EnableInput();
-        thrusterVolumeCounter = Mathf.Clamp(stateAge,0,30);
+        thrusterVolumeCounter = Mathf.Clamp(stateAge, 0, 30);
         player.vfx.StopPrimaryThrusters();
         player.IgnoreIdleAnimationReset = true;
 
         base.exit();
-    }
-    void StartJumpSequence()
-    {
-        player.IsJumping = true;
-    }
-    public void RunJump()
-    {
-        player.rb.linearVelocity = new Vector3(player.rb.linearVelocity.x, player.GetJumpForce(), player.rb.linearVelocity.z);
-
     }
 }

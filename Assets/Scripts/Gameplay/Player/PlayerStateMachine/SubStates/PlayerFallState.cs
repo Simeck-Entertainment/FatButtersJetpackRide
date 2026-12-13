@@ -34,12 +34,6 @@ public class PlayerFallState : PlayerAliveState
         }
         if (stateAge > 2 && player.TouchingGround)
         {
-            if (player.IsJumping)
-            {
-                PlayAnim("JumpLand");
-                player.IsJumping = false;
-            }
-            else
             {
                 PlayAnim("Land");
             }
@@ -48,6 +42,7 @@ public class PlayerFallState : PlayerAliveState
         }
         if(player.input.GoThrust && player.JetpackActivationPossible)
         {
+            PlayAnim("midAirLaunch");
             player.stateMachine.changeState(player.playerThrustState);
         }
         if (stateAge == 120)

@@ -555,9 +555,9 @@ MonoBehaviour:
   slowWalkSpeed: 1
   mediumWalkSpeed: 5
   fastWalkSpeed: 10
-  SlowWalkMinAngle: 15
-  MediumWalkMinAngle: 25
-  FastWalkMinAngle: 35
+  SlowWalkMinAngle: 10
+  MediumWalkMinAngle: 20
+  FastWalkMinAngle: 30
   HarmfulTouch: 0
   HarmfulDamageAmount: 0
   HarmfulTouchObjectPosition: {x: 0, y: 0, z: 0}

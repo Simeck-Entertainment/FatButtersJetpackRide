@@ -1,7 +1,7 @@
 fileFormatVersion: 2
 guid: 1befcb54278689d47a09695c2c0e7e3c
 ModelImporter:
-  serializedVersion: 22200
+  serializedVersion: 24300
   internalIDToNameTable: []
   externalObjects: {}
   materials:
@@ -9,6 +9,7 @@ ModelImporter:
     materialName: 0
     materialSearch: 1
     materialLocation: 1
+    searchTexturesGlobally: 1
   animations:
     legacyGenerateAnimations: 4
     bakeSimulation: 0
@@ -609,7 +610,7 @@ ModelImporter:
       transformMask: []
       maskType: 3
       maskSource: {instanceID: 0}
-      additiveReferencePoseFrame: 636
+      additiveReferencePoseFrame: 100
     - serializedVersion: 16
       name: JumpStart
       takeName: JumpStart
@@ -643,7 +644,7 @@ ModelImporter:
       name: jumpAir
       takeName: jumpAir
       internalID: -5481062568332213290
-      firstFrame: 731
+      firstFrame: 736
       lastFrame: 740
       wrapMode: 0
       orientationOffsetY: 0
@@ -667,7 +668,7 @@ ModelImporter:
       transformMask: []
       maskType: 3
       maskSource: {instanceID: 0}
-      additiveReferencePoseFrame: 636
+      additiveReferencePoseFrame: 735
     - serializedVersion: 16
       name: jumpLand
       takeName: jumpLand
@@ -696,13 +697,42 @@ ModelImporter:
       transformMask: []
       maskType: 3
       maskSource: {instanceID: 0}
-      additiveReferencePoseFrame: 636
+      additiveReferencePoseFrame: 741
     - serializedVersion: 16
       name: jumpStartToAirIdle
       takeName: jumpStartToAirIdle
       internalID: 6420103241631491006
-      firstFrame: 761
+      firstFrame: 762
       lastFrame: 770
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 761
+    - serializedVersion: 16
+      name: JumpEndToAirIdle
+      takeName: JumpEndToAirIdle
+      internalID: 7358559335057955335
+      firstFrame: 901
+      lastFrame: 910
       wrapMode: 0
       orientationOffsetY: 0
       level: 0
@@ -752,6 +782,9 @@ ModelImporter:
     maxBonesPerVertex: 10
     minBoneWeight: 0.001
     optimizeBones: 0
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
     meshOptimizationFlags: -1
     indexFormat: 0
     secondaryUVAngleDistortion: 8

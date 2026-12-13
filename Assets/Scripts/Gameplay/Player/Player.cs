@@ -27,6 +27,7 @@ public class Player : MonoBehaviour
     public PlayerDangleState playerDangleState { get; set; }
     public PlayerHurtState playerHurtState { get; set; }
     public PlayerOHKState playerOHKState { get; set; }
+    public PlayerJumpState playerJumpState { get; set; }
     public PlayerThrustState playerThrustState { get; set; }
     public PlayerTummyDeathState playerTummyDeathState { get; set; }
     public PlayerWinState playerWinState {get; set;}
@@ -213,6 +214,7 @@ public class Player : MonoBehaviour
         playerDangleState = new PlayerDangleState(this, stateMachine);
         playerHurtState = new PlayerHurtState(this, stateMachine);
         playerOHKState = new PlayerOHKState(this, stateMachine);
+        playerJumpState = new PlayerJumpState(this, stateMachine);
         playerThrustState = new PlayerThrustState(this, stateMachine);
         playerTummyDeathState = new PlayerTummyDeathState(this, stateMachine);
         playerWinState = new PlayerWinState(this, stateMachine);
