@@ -29,16 +29,19 @@ public class PlayerWalkState : PlayerAliveState
         if (walkSpeedEnum == WalkSpeed.Stop)
         {
             player.stateMachine.changeState(player.playerIdleState);
+            return;
         }
         if (player.input.GoThrust && player.IsGrounded)
         {
             // Ground + thrust = jump. Enter JumpState for the ground wind-up sequence.
             player.stateMachine.changeState(player.playerJumpState);
+            return;
         }
         else if (player.input.GoThrust && !player.IsGrounded)
         {
             // Air + thrust = jetpack only. Skip the jump and go straight to ThrustState.
             player.stateMachine.changeState(player.playerThrustState);
+            return;
         }
 
 
