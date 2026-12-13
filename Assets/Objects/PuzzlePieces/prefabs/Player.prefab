@@ -335,7 +335,7 @@ MonoBehaviour:
     m_SingletonActionBindings:
     - m_Name: 
       m_Id: 578732c1-a3e8-4042-9865-1d2bce80efdc
-      m_Path: <Keyboard>/z
+      m_Path: <Keyboard>/shift
       m_Interactions: 
       m_Processors: 
       m_Groups: 
