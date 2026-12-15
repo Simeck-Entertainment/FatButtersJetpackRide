@@ -3,6 +3,13 @@ using System.Collections.Generic;
 using UnityEngine;
 
 public class MrSuds : MonoBehaviour{
+
+    [Header("Connected level objects")]
+    [SerializeField] public Player player;
+    [SerializeField] public GameObject finishFlag;
+    [SerializeField] public Animator anim;
+    [SerializeField] public AudioSource sfx;
+
     [System.NonSerialized] public MrSudsStateMachine stateMachine; //This gets set at start.
     public MrSudsIdleState mrSudsIdleState { get; set; }
     // Start is called before the first frame update
