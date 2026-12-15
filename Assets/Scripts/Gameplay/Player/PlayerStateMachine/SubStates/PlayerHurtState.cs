@@ -33,6 +33,7 @@ public class PlayerHurtState : PlayerAliveState
         player.rb.AddExplosionForce(player.hurtJumpForce,player.HarmfulTouchObjectPosition,10.0f,10.0f,ForceMode.Force);
         stateAge++;
         if (stateAge >= 22f){ // hardcoding the animation length in frames.
+            PlayAnim("enterFallDangle");
             player.stateMachine.changeState(player.playerEnterDangleState);
         }
         
