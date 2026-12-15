@@ -1,6 +1,8 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using Unity.VisualScripting;
+using UnityEngine.AdaptivePerformance;
 
 public class CorgiSense : MonoBehaviour
 {
@@ -13,13 +15,17 @@ public class CorgiSense : MonoBehaviour
     [SerializeField] Transform sourceTransform;
     [SerializeField] TMP_Text DistanceText;
     int dist;
+    [SerializeField] bool demoMode;
     [SerializeField] bool haveFinish;
     [SerializeField] Vector3 GoalPos;
     // Start is called before the first frame update
     void Start()
     {
         GetFinish();
-
+        if (demoMode)
+        {
+            HolderObj.parent.gameObject.SetActive(false);
+        }
     }
 
     private void GetFinish(){

@@ -89,11 +89,6 @@ public class GameplayUIModel : Model
         get
         {
             // We'll refresh this each time we change UIState
-
-            if(demoMode)
-            {
-                return false;
-            }
             return collectibleData.CorgiSenseEnabled;
         }
     }
@@ -131,6 +126,17 @@ public class GameplayUIModel : Model
             {
                 IsRunningHurt = false;
             }
+        }
+
+
+        if (demoMode) {
+
+            if(collectibleData.CorgiSenseEnabled != demoModeBeaten)
+            {
+                SaveManager.Instance.collectibleData.CorgiSenseEnabled = demoModeBeaten;
+                SaveManager.Instance.Save();
+            }
+        
         }
     }
 

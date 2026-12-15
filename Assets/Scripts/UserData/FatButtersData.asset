@@ -25,9 +25,9 @@ MonoBehaviour:
   MusicVolumeLevel: 0.43046713
   SFXVolumeLevel: 0.43046713
   OnScreenControlsEnabled: 0
-  CorgiSenseEnabled: 0
+  CorgiSenseEnabled: 1
   GraphicsQualityLevel: 0
   Keys: 0
   GameplayTestingMode: 0
-  ignoreSaveData: 1
+  ignoreSaveData: 0
   hapticsEnabled: 0

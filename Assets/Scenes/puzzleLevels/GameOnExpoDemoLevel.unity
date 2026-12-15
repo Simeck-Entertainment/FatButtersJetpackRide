@@ -9769,6 +9769,11 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3801722403214938280, guid: 2b18807d1d6a7bf42a77703358bb36cb, type: 3}
   m_PrefabInstance: {fileID: 2008576662}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &378095060 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3081379059941151921, guid: 2b18807d1d6a7bf42a77703358bb36cb, type: 3}
+  m_PrefabInstance: {fileID: 2008576662}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &380560249
 GameObject:
   m_ObjectHideFlags: 0
@@ -40390,6 +40395,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -195
       objectReference: {fileID: 0}
+    - target: {fileID: 825205794495166373, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 830729898375086784, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
       propertyPath: m_Size
       value: 1
@@ -40674,6 +40683,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2987621447055731208, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
+      propertyPath: Finish
+      value: 
+      objectReference: {fileID: 378095060}
+    - target: {fileID: 2987621447055731208, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
+      propertyPath: demoMode
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3143248852104229790, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -40818,6 +40835,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3815910065348104373, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
+      propertyPath: shortcutInput.m_Name
+      value: Shortcut Input
+      objectReference: {fileID: 0}
     - target: {fileID: 4479873998363021241, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -40865,6 +40886,10 @@ PrefabInstance:
     - target: {fileID: 4830308402563644713, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215312291828657105, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
+      propertyPath: shortcutInput.m_Name
+      value: Shortcut Input
       objectReference: {fileID: 0}
     - target: {fileID: 6157375582882485007, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
       propertyPath: shortcutInput.m_Name

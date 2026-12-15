@@ -370,6 +370,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Permanent GameObjects
       objectReference: {fileID: 0}
+    - target: {fileID: 7714855528621742734, guid: 9ab5ae76cc4e622468e02d1b234df5df, type: 3}
+      propertyPath: demoMode
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7891726891908269700, guid: 9ab5ae76cc4e622468e02d1b234df5df, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

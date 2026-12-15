@@ -10,9 +10,13 @@ public class SaveManager : Singleton<SaveManager>
     [SerializeField] public bool demoMode;
 
     private string saveFilename = "/ButtersSaveData.dat";
+    private string DemoSaveFilename = "/ButtersDemoData.dat";
 
     protected override void Awake()
     {
+        if (Instance != null && Instance != this && demoMode) {
+            Instance.demoMode = true;
+            }
         base.Awake();
 
         if (!markedToDestroy && !collectibleData.IgnoreSaveData)
@@ -23,30 +27,37 @@ public class SaveManager : Singleton<SaveManager>
 
     public void EnsureSaveFileExists()
     {
-        if (File.Exists(Application.persistentDataPath + saveFilename))
+        if (demoMode)
         {
-            Load();
-        }
-        else
-        {
-            if (demoMode)
+            if (File.Exists(Application.persistentDataPath + DemoSaveFilename))
             {
-                CreateDemoSave();
+                SaveUnBeatenDemoStatus();
             } else {
+            CreateDemoSave();
+            }
+        } else {
+            if (File.Exists(Application.persistentDataPath + saveFilename))
+            {
+                Load();
+            }
+            else
+            {
                 CreateNewSave();
             }
         }
+
+
     }
 
 
 public void CreateDemoSave()
     {
-        if(File.Exists(Application.persistentDataPath + saveFilename))
+        if(File.Exists(Application.persistentDataPath + DemoSaveFilename))
         {
-            File.Delete(Application.persistentDataPath + saveFilename);
+            File.Delete(Application.persistentDataPath + DemoSaveFilename);
         }
         BinaryFormatter binaryFormatter = new BinaryFormatter();
-        FileStream saveFile = File.Create(Application.persistentDataPath + saveFilename);
+        FileStream saveFile = File.Create(Application.persistentDataPath + DemoSaveFilename);
         SaveData data = new SaveData();
         data.bones = 0;
         data.fuelUpgrade = 25;
@@ -70,7 +81,7 @@ public void CreateDemoSave()
         data.SceneToLoad = "";
         data.LastLoadedLevel = "";
         data.OnScreenControlsEnabled = false;
-        data.CorgiSenseEnabled = true;
+        data.CorgiSenseEnabled = false;
         data.SceneToLoad = "";
         data.LastLoadedLevel = "";
         data.LastLoadedLevelInt = 0;
@@ -90,10 +101,124 @@ public void CreateDemoSave()
         binaryFormatter.Serialize(saveFile,data);
         saveFile.Close();
         //Debug.Log("new save file created.");
-        Load();
+        LoadDemoSave();
     }
+    public void SaveUnBeatenDemoStatus()
+    {
+        if(!collectibleData.IgnoreSaveData)
+        {
+            
+            BinaryFormatter binaryFormatter = new BinaryFormatter();
+            if(File.Exists(Application.persistentDataPath + DemoSaveFilename))
+            {
+                File.Delete(Application.persistentDataPath + DemoSaveFilename);
+            }
+            FileStream saveFile = File.Create(Application.persistentDataPath + DemoSaveFilename);
+            SaveData data = new SaveData();
+            data.bones = collectibleData.BONES;
+            data.fuelUpgrade = collectibleData.fuelUpgradeLevel;
+            data.thrustUpgrade = collectibleData.thrustUpgradeLevel;
+            data.treatsUpgrade = collectibleData.treatsUpgradeLevel;
+            data.StartWithBall = collectibleData.HASBALL;
+            data.killAds = collectibleData.killAds;
+            data.LevelBeaten = collectibleData.LevelBeaten;
+            data.currentSkin = collectibleData.CurrentSkin;
+            data.haveSkins = collectibleData.HaveSkins;
+            data.ageGateQuestionAnswered = userInfo.AgeGateQuestionAnswered;
+            data.analyticsConsentAnswered = userInfo.analyticsConsentAnswered;
+            data.dataCollectionConsent = userInfo.dataCollectionConsent;
+            data.isOldEnoughForAds = userInfo.isOldEnoughForAds;
+            data.MasterVolumeLevel = collectibleData.MasterVolumeLevel;
+            data.MusicVolumeLevel = collectibleData.MusicVolumeLevel;
+            data.SFXVolumeLevel = collectibleData.SFXVolumeLevel;
+            data.hapticsEnabled = collectibleData.HapticsEnabled;
+            data.OnScreenControlsEnabled = collectibleData.OnScreenControlsEnabled;
+            data.CorgiSenseEnabled = false;
+            data.monthBorn = userInfo.monthBorn;
+            data.dayBorn = userInfo.dayBorn;
+            data.yearBorn = userInfo.yearBorn;
+            data.SceneToLoad = sceneLoadData.SceneToLoad;
+            data.LastLoadedLevel = sceneLoadData.LastLoadedLevel;
+            data.LastLoadedLevelInt = sceneLoadData.LastLoadedLevelInt;
+            data.AdHistoryCounter = sceneLoadData.adHistoryCounter;
+            data.LastMotdRead = userInfo.LastMoTDRead;
+            data.LastMotdVersion = userInfo.LastMoTDVersion;
+            data.LevelSelectBanners = userInfo.LevelSelectBanners;
+            data.PauseMenuBanners = userInfo.PauseMenuBanners;
+            data.InterstitialToggle = userInfo.InterstitialToggle;
+            data.InterstitialFrequency = userInfo.InterstitialFrequency;
+            data.BoneDoublerToggle = userInfo.BoneDoublerToggle;
+            data.GraphicsQualityLevel = collectibleData.GraphicsQualityLevel;
 
+            //These are permanent IAP purchases and should be treated with care.
+            data.killAds = false;
+            data.haveSkins = new bool[collectibleData.HaveSkins.Length];
+            data.haveSkins[0] = true;
 
+            binaryFormatter.Serialize(saveFile, data);
+            saveFile.Close();
+            //Debug.Log("new save file created.");
+            LoadDemoSave();
+        }
+    }
+    public void SaveBeatenDemoStatus()
+    {
+        if(!collectibleData.IgnoreSaveData)
+        {
+            
+            BinaryFormatter binaryFormatter = new BinaryFormatter();
+            if(File.Exists(Application.persistentDataPath + DemoSaveFilename))
+            {
+                File.Delete(Application.persistentDataPath + DemoSaveFilename);
+            }
+            FileStream saveFile = File.Create(Application.persistentDataPath + DemoSaveFilename);
+            SaveData data = new SaveData();
+            data.bones = collectibleData.BONES;
+            data.fuelUpgrade = collectibleData.fuelUpgradeLevel;
+            data.thrustUpgrade = collectibleData.thrustUpgradeLevel;
+            data.treatsUpgrade = collectibleData.treatsUpgradeLevel;
+            data.StartWithBall = collectibleData.HASBALL;
+            data.killAds = collectibleData.killAds;
+            data.LevelBeaten = collectibleData.LevelBeaten;
+            data.currentSkin = collectibleData.CurrentSkin;
+            data.haveSkins = collectibleData.HaveSkins;
+            data.ageGateQuestionAnswered = userInfo.AgeGateQuestionAnswered;
+            data.analyticsConsentAnswered = userInfo.analyticsConsentAnswered;
+            data.dataCollectionConsent = userInfo.dataCollectionConsent;
+            data.isOldEnoughForAds = userInfo.isOldEnoughForAds;
+            data.MasterVolumeLevel = collectibleData.MasterVolumeLevel;
+            data.MusicVolumeLevel = collectibleData.MusicVolumeLevel;
+            data.SFXVolumeLevel = collectibleData.SFXVolumeLevel;
+            data.hapticsEnabled = collectibleData.HapticsEnabled;
+            data.OnScreenControlsEnabled = collectibleData.OnScreenControlsEnabled;
+            data.CorgiSenseEnabled = true;
+            data.monthBorn = userInfo.monthBorn;
+            data.dayBorn = userInfo.dayBorn;
+            data.yearBorn = userInfo.yearBorn;
+            data.SceneToLoad = sceneLoadData.SceneToLoad;
+            data.LastLoadedLevel = sceneLoadData.LastLoadedLevel;
+            data.LastLoadedLevelInt = sceneLoadData.LastLoadedLevelInt;
+            data.AdHistoryCounter = sceneLoadData.adHistoryCounter;
+            data.LastMotdRead = userInfo.LastMoTDRead;
+            data.LastMotdVersion = userInfo.LastMoTDVersion;
+            data.LevelSelectBanners = userInfo.LevelSelectBanners;
+            data.PauseMenuBanners = userInfo.PauseMenuBanners;
+            data.InterstitialToggle = userInfo.InterstitialToggle;
+            data.InterstitialFrequency = userInfo.InterstitialFrequency;
+            data.BoneDoublerToggle = userInfo.BoneDoublerToggle;
+            data.GraphicsQualityLevel = collectibleData.GraphicsQualityLevel;
+
+            //These are permanent IAP purchases and should be treated with care.
+            data.killAds = false;
+            data.haveSkins = new bool[collectibleData.HaveSkins.Length];
+            data.haveSkins[0] = true;
+
+            binaryFormatter.Serialize(saveFile, data);
+            saveFile.Close();
+            //Debug.Log("new save file created.");
+            LoadDemoSave();
+        }
+    }
 
     public void CreateNewSave()
     {
@@ -153,6 +278,19 @@ public void CreateDemoSave()
     {
         if(!collectibleData.IgnoreSaveData)
         {
+            if (demoMode)
+            {
+                if (collectibleData.CorgiSenseEnabled)//This is the only difference between a beaten save and an unbeaten one.
+                {
+                    SaveBeatenDemoStatus();
+                } else
+                {
+                    SaveUnBeatenDemoStatus();
+                }
+                return;
+            }
+
+
             BinaryFormatter binaryFormatter = new BinaryFormatter();
             if(File.Exists(Application.persistentDataPath + saveFilename))
             {
@@ -199,11 +337,61 @@ public void CreateDemoSave()
             saveFile.Close();
         }
     }
-
+    public void LoadDemoSave()
+    {
+        if(!collectibleData.IgnoreSaveData)
+        {
+            BinaryFormatter bf = new BinaryFormatter();
+            FileStream file = File.Open(Application.persistentDataPath + DemoSaveFilename, FileMode.Open, FileAccess.Read);
+            SaveData data = (SaveData)bf.Deserialize(file);
+            file.Close();
+            collectibleData.BONES = data.bones;
+            collectibleData.fuelUpgradeLevel = data.fuelUpgrade;
+            collectibleData.thrustUpgradeLevel = data.thrustUpgrade;
+            collectibleData.treatsUpgradeLevel = data.treatsUpgrade;
+            collectibleData.HASBALL = data.StartWithBall;
+            collectibleData.killAds = data.killAds;
+            collectibleData.LevelBeaten = data.LevelBeaten;
+            collectibleData.CurrentSkin = data.currentSkin;
+            collectibleData.HaveSkins = data.haveSkins;
+            userInfo.analyticsConsentAnswered = data.analyticsConsentAnswered;
+            userInfo.AgeGateQuestionAnswered = data.ageGateQuestionAnswered;
+            userInfo.dataCollectionConsent = data.dataCollectionConsent;
+            userInfo.isOldEnoughForAds = data.isOldEnoughForAds;
+            userInfo.monthBorn = data.monthBorn;
+            userInfo.dayBorn = data.dayBorn;
+            userInfo.yearBorn = data.yearBorn;
+            userInfo.LastMoTDRead = data.LastMotdRead;
+            userInfo.LastMoTDVersion = data.LastMotdVersion;
+            collectibleData.MasterVolumeLevel = data.MasterVolumeLevel;
+            collectibleData.MusicVolumeLevel = data.MusicVolumeLevel;
+            collectibleData.SFXVolumeLevel = data.SFXVolumeLevel;
+            collectibleData.HapticsEnabled = data.hapticsEnabled;
+            collectibleData.OnScreenControlsEnabled = data.OnScreenControlsEnabled;
+            collectibleData.CorgiSenseEnabled = data.CorgiSenseEnabled;
+            sceneLoadData.SceneToLoad = data.SceneToLoad;
+            sceneLoadData.LastLoadedLevel = data.LastLoadedLevel;
+            sceneLoadData.LastLoadedLevelInt = data.LastLoadedLevelInt;
+            sceneLoadData.adHistoryCounter = data.AdHistoryCounter;
+            userInfo.LevelSelectBanners = data.LevelSelectBanners;
+            userInfo.PauseMenuBanners = data.PauseMenuBanners;
+            userInfo.InterstitialToggle = data.InterstitialToggle;
+            userInfo.InterstitialFrequency = data.InterstitialFrequency;
+            userInfo.BoneDoublerToggle = data.BoneDoublerToggle;
+            collectibleData.GraphicsQualityLevel = data.GraphicsQualityLevel;
+        }
+    }
     public void Load()
     {
         if(!collectibleData.IgnoreSaveData)
         {
+
+
+            if (demoMode)
+            {
+                LoadDemoSave();
+                return;
+            }
             BinaryFormatter bf = new BinaryFormatter();
             FileStream file = File.Open(Application.persistentDataPath + saveFilename, FileMode.Open, FileAccess.Read);
             SaveData data = (SaveData)bf.Deserialize(file);
