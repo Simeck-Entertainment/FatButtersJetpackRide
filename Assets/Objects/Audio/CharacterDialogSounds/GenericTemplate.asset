@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1bac62316f35f44584f917ae74c0c73, type: 3}
+  m_Name: GenericTemplate
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterDialogSounds
+  CharacterName: GenericTemplate
+  portrait: {fileID: 0}
+  A: {fileID: 8300000, guid: d735cf2059cb95246bc4ccfc0bea39f6, type: 3}
+  B: {fileID: 8300000, guid: ff38f4e7ffe9a3a45bba698eb9c7d1d0, type: 3}
+  C: {fileID: 8300000, guid: 52fa815787870534a841ee60065c7354, type: 3}
+  D: {fileID: 8300000, guid: 4b69796184fe2dc4db3b666750595b18, type: 3}
+  E: {fileID: 8300000, guid: 581d16093322fc841a957d877089c6b4, type: 3}
+  F: {fileID: 8300000, guid: 2eb95fdaa1c4fae4c8cfb27758617342, type: 3}
+  G: {fileID: 8300000, guid: ea57ca3ac3017994eb1796f1cb697b53, type: 3}
+  H: {fileID: 8300000, guid: dcfde521f641bc94a8cbd7680a0e92ee, type: 3}
+  I: {fileID: 8300000, guid: 37ba570a574c8c943a3c8960ea46aa3c, type: 3}
+  J: {fileID: 8300000, guid: 879186bb1ee7e894a9d8b31821d013b5, type: 3}
+  K: {fileID: 8300000, guid: e2318c2700dcd3648962f13b32b124c5, type: 3}
+  L: {fileID: 8300000, guid: 26529231f1061454681868c1a8af649d, type: 3}
+  M: {fileID: 8300000, guid: 141435e8a242b0745afa55f13abedb55, type: 3}
+  N: {fileID: 8300000, guid: 1dc0d61008cdc0044a830e677947902b, type: 3}
+  O: {fileID: 8300000, guid: d242c261cdfb1bc45b47a71d657d4598, type: 3}
+  P: {fileID: 8300000, guid: 85b9989c6f5872a4a9741a86f2ce8bb7, type: 3}
+  Q: {fileID: 8300000, guid: e708f46c0108cc24a81a5b4b5367476d, type: 3}
+  R: {fileID: 8300000, guid: e65c4ad2a1741f043bf219fa474326f7, type: 3}
+  S: {fileID: 8300000, guid: 7b40a4fe68988ad419d8ca3713881033, type: 3}
+  T: {fileID: 8300000, guid: 085492250b0d98b41973e2dfa38c0e7f, type: 3}
+  U: {fileID: 8300000, guid: 0477c93e45eb72842abf60858b150ebb, type: 3}
+  V: {fileID: 8300000, guid: 5b9117130af9aa84db9076d3e48e0678, type: 3}
+  W: {fileID: 8300000, guid: 7ca5d76ce96adc24ab97aba5e59c55b7, type: 3}
+  X: {fileID: 8300000, guid: 997b657d63fc8814e8df44a3302e741e, type: 3}
+  Y: {fileID: 8300000, guid: b7d39a2a6b1870b48b440fefb894784f, type: 3}
+  Z: {fileID: 8300000, guid: 71c052a6b6869454db9e01b9b3afddf0, type: 3}
+  ONE: {fileID: 8300000, guid: 7e30a0051fc4af846b9c893b5a309248, type: 3}
+  TWO: {fileID: 8300000, guid: 17ac8ca1d6def10499e076d8989322d0, type: 3}
+  THREE: {fileID: 8300000, guid: 35406066084dac44db0bf5d4dd847623, type: 3}
+  FOUR: {fileID: 8300000, guid: b82950fb33c08024fa3ce94d1b9fcb20, type: 3}
+  FIVE: {fileID: 8300000, guid: 73dfda3ed3ccd724a92977e336bb0b98, type: 3}
+  SIX: {fileID: 8300000, guid: b4bfda03fdd8e284fb695a661180264a, type: 3}
+  SEVEN: {fileID: 8300000, guid: 9ecd1d86c78d0904b93ddd91f67fefd9, type: 3}
+  EIGHT: {fileID: 8300000, guid: a907bb1f5ca74b84ea324c6dd3b1f984, type: 3}
+  NINE: {fileID: 8300000, guid: 8acca503518e56b4c820902e17a12129, type: 3}
+  ZERO: {fileID: 8300000, guid: 329541a6084c588488eed107ae9f21c0, type: 3}
+  AMPERSAND: {fileID: 8300000, guid: 375e6499decb32d46b5a3f838b90928a, type: 3}

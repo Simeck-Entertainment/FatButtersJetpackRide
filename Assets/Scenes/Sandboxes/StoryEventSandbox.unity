@@ -2018,6 +2018,7 @@ MonoBehaviour:
   title: Step1
   speaker: Butters
   dialogText: Hi guys
+  dialogLib: {fileID: 11400000, guid: f28ad2066295f1943b6304640173311f, type: 2}
 --- !u!114 &1967606009
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -10,11 +10,13 @@ public class ShowDialogAction : StoryActionBase
     [Tooltip("Title shown at the top of the dialog (optional).")]
     [SerializeField] private string title;
 
-    [Tooltip("Speaker name shown above the dialog text (optional).")]
+    [Tooltip("Speaker name shown above the dialog text.")]
     [SerializeField] private string speaker;
 
     [Tooltip("The body text displayed in the dialog.")]
     [SerializeField, TextArea(3, 10)] private string dialogText = "...";
+    [Header("Be sure to set the dialogLib so that the voice engine knows which character to use.")]
+    [SerializeField] private CharacterDialogLibrary dialogLib;
 
     public override void Execute(StoryStepContext context)
     {

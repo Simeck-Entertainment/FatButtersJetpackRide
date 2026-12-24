@@ -40,7 +40,7 @@ public class CharacterDialogLibrary : ScriptableObject
 [SerializeField] public AudioClip SEVEN;
 [SerializeField] public AudioClip EIGHT;
 [SerializeField] public AudioClip NINE;
-[SerializeField] public AudioClip TEN;
+[SerializeField] public AudioClip ZERO;
 [SerializeField] public AudioClip AMPERSAND;
 
 
