@@ -1055,6 +1055,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8256631274622136271, guid: 032540e3baf3dba45acc44afd6276a18, type: 3}
+      propertyPath: input
+      value: 
+      objectReference: {fileID: 5455077349430946520}
     - target: {fileID: 8300483143176987220, guid: 032540e3baf3dba45acc44afd6276a18, type: 3}
       propertyPath: player
       value: 

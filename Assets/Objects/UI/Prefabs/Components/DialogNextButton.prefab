@@ -12,6 +12,8 @@ GameObject:
   - component: {fileID: 784882532301345750}
   - component: {fileID: 1442276377633724647}
   - component: {fileID: 502149040365714909}
+  - component: {fileID: 9164291014892431798}
+  - component: {fileID: 2319695649118418429}
   m_Layer: 0
   m_Name: DialogNextButton
   m_TagString: Untagged
@@ -120,3 +122,35 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &9164291014892431798
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8261708586184700537}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfc9a4d6c0d1aed4f83bb19422a7ff0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShowWhenDialogMessageShowingViewModel
+  Model: {fileID: 0}
+--- !u!114 &2319695649118418429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8261708586184700537}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9f98c31c66717c41a8d89eb445151e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogViewModel
+  Model: {fileID: 0}
+  titleText: {fileID: 0}
+  speakerText: {fileID: 0}
+  dialogText: {fileID: 0}
+  continueButton: {fileID: 502149040365714909}
+  dialogPanel: {fileID: 0}
+  dismissOnThrust: 1

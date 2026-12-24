@@ -4,7 +4,9 @@ public class UnlockControlsAction : StoryActionBase
 {
     public override void Execute(StoryStepContext context)
     {
-       if (context?.Player?.input == null) return;
+       if (context?.Player?.input == null){ return;}
         context.Player.input.EnableInput();
+        context.Player.input.DisableDialogMode();
+
     }
 }

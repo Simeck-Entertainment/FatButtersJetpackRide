@@ -10,15 +10,14 @@ using UnityEngine.UI;
 public class DialogViewModel : ViewModel<DialogModel>
 {
     [Header("Text")]
-    [SerializeField] private TextMeshProUGUI titleText;
     [SerializeField] private TextMeshProUGUI speakerText;
     [SerializeField] private TextMeshProUGUI dialogText;
+    [SerializeField] private InputDriver input;
 
     [Header("Controls")]
     [SerializeField] private Button continueButton;
 
     [Header("Layout")]
-    [SerializeField] private GameObject dialogPanel;
 
     [Header("Input")]
     [Tooltip("If true, pressing Thrust will dismiss the dialog.")]
@@ -30,22 +29,23 @@ public class DialogViewModel : ViewModel<DialogModel>
 
         if (continueButton == null)
             continueButton = GetComponentInChildren<Button>(includeInactive: true);
-
-        if (dialogPanel == null)
-            dialogPanel = gameObject;
     }
-
+private void Update()
+{
+    if (Model == null || !Model.ShowingDialog) return;
+    if (input != null && input.DialogSelect)
+    {
+        Model.HideDialog();
+    }
+}
     protected override void OnModelChanged()
     {
         if (Model == null) return;
 
         bool showing = Model.ShowingDialog;
 
-        dialogPanel?.SetActive(showing);
-
         if (!showing) return;
 
-        titleText.text = string.IsNullOrEmpty(Model.Title) ? "" : Model.Title;
         speakerText.text = string.IsNullOrEmpty(Model.Speaker) ? "" : Model.Speaker;
         dialogText.text = Model.DialogText;
     }

@@ -18,6 +18,7 @@ public class InputDriver : MonoBehaviour
 {
     [Header("Global settings")]
     [SerializeField] public bool inputEnabled;
+    [SerializeField] public bool dialogMode;
     [Header("Mobile input variables")]
     [SerializeField] private float deviceRoll;
     public static bool HasGyroscope { get { return SystemInfo.supportsGyroscope; } }
@@ -82,6 +83,7 @@ public class InputDriver : MonoBehaviour
     public bool GoCcw;
     public bool GoBoost;  // Boost : Multi-touch (mobile) or Thrust + M key (Pc/Gamepad)
     public float aimAngle;
+    public bool DialogSelect;
 
     protected void OnEnable()
     {
@@ -116,6 +118,7 @@ public class InputDriver : MonoBehaviour
     {
 
         if (!inputEnabled) { return; } //Only accept input when input is enabled.
+
         SetAllControlValues();
         switch (QueryCurrentInputMethod())
         {
@@ -145,6 +148,13 @@ public class InputDriver : MonoBehaviour
                 touchThrust = FilterTouchInput();
                 break;
         }
+
+        if (dialogMode) //When in dialog mode, we only listen for the thrust control.
+        {
+            DialogSelect = OSThrustPressed || KBThrustPressed || touchThrust || GPThrustPressed;
+            return;
+        }
+
         //Amalgam variable checkers.
         GoThrust = OSThrustPressed || KBThrustPressed || touchThrust || GPThrustPressed;
 
@@ -369,6 +379,14 @@ public class InputDriver : MonoBehaviour
     {
         KBCurrentAngle = KBAccelerationTimer = 0f;
         KBCWPressed = KBCCWPressed = KBThrustPressed =KBBoostPressed = false;
+    }
+    public void EnableDialogMode()
+    {
+        dialogMode = true;
+    }
+    public void DisableDialogMode()
+    {
+        dialogMode = false;
     }
     public enum CurrentInputMethod {MotionControls, Gamepad, OnScreenControls, Keyboard}
 

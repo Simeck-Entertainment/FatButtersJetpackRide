@@ -1907,6 +1907,7 @@ GameObject:
   - component: {fileID: 1967606003}
   - component: {fileID: 1967606004}
   - component: {fileID: 1967606006}
+  - component: {fileID: 1967606011}
   - component: {fileID: 1967606009}
   - component: {fileID: 1967606008}
   - component: {fileID: 1967606010}
@@ -1951,7 +1952,7 @@ MonoBehaviour:
     completionTimerDuration: 0
     completionSignalId: 3
     actions:
-    - {fileID: 1967606009}
+    - {fileID: 1967606011}
     runImmediately: 0
   - triggerStepIndex: 1
     completionType: 4
@@ -1966,7 +1967,7 @@ MonoBehaviour:
     completionSignalId: 3
     actions:
     - {fileID: 1967606010}
-    runImmediately: 0
+    runImmediately: 1
   currentStepIndex: 0
   player: {fileID: 1428399598}
   uiManager: {fileID: 750659455}
@@ -2043,6 +2044,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c9da72392ba24244ea3c38c78930ff5e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UnlockControlsAction
+--- !u!114 &1967606011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967606001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5a00e692445a2445951e141f3f30925, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LockGameplayControlsAction
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

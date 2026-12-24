@@ -21,6 +21,11 @@ public class ShowDialogAction : StoryActionBase
     public override void Execute(StoryStepContext context)
     {
         if (context?.UIManager == null) return;
+
+        //turn into a rolling thing that shows each character in order later.
         context.UIManager.ShowDialog(title, speaker, dialogText);
+
+        //execute the voice.
+
     }
 }
