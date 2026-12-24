@@ -11,12 +11,13 @@ public class ShowDialogAction : StoryActionBase
     [SerializeField] private string title;
 
     [Tooltip("Speaker name shown above the dialog text.")]
-    [SerializeField] private string speaker;
+    private string speaker => GibberishDialogLib.CharacterName;
 
     [Tooltip("The body text displayed in the dialog.")]
     [SerializeField, TextArea(3, 10)] private string dialogText = "...";
-    [Header("Be sure to set the dialogLib so that the voice engine knows which character to use.")]
-    [SerializeField] private CharacterDialogLibrary dialogLib;
+    [Header("Be sure to set the dialog details so that the voice engine knows which character and voice method to use.\nGibberishDialogLib is required while voiceClip overrides if available.")]
+    [SerializeField] private CharacterDialogLibrary GibberishDialogLib;
+    [SerializeField] private AudioClip voiceClip;
 
     public override void Execute(StoryStepContext context)
     {

@@ -1,3 +1,4 @@
+using NaughtyAttributes;
 using UnityEngine;
 using UnityEngine.InputSystem;
 /*
@@ -84,6 +85,11 @@ public class InputDriver : MonoBehaviour
     public bool GoBoost;  // Boost : Multi-touch (mobile) or Thrust + M key (Pc/Gamepad)
     public float aimAngle;
     public bool DialogSelect;
+    //Dialog mode edge detection
+    [System.NonSerialized] private bool _previousDialogSelect;
+    public bool DialogSelectPressed { get; private set; }
+
+
 
     protected void OnEnable()
     {
@@ -151,9 +157,13 @@ public class InputDriver : MonoBehaviour
 
         if (dialogMode) //When in dialog mode, we only listen for the thrust control.
         {
-            DialogSelect = OSThrustPressed || KBThrustPressed || touchThrust || GPThrustPressed;
+            bool newDialogSelect = OSThrustPressed || KBThrustPressed || touchThrust || GPThrustPressed;
+            DialogSelectPressed = newDialogSelect && !_previousDialogSelect; // rising edge — one frame only
+            _previousDialogSelect = newDialogSelect;
+            DialogSelect = newDialogSelect;
             return;
         }
+
 
         //Amalgam variable checkers.
         GoThrust = OSThrustPressed || KBThrustPressed || touchThrust || GPThrustPressed;
@@ -380,14 +390,22 @@ public class InputDriver : MonoBehaviour
         KBCurrentAngle = KBAccelerationTimer = 0f;
         KBCWPressed = KBCCWPressed = KBThrustPressed =KBBoostPressed = false;
     }
-    public void EnableDialogMode()
-    {
-        dialogMode = true;
-    }
-    public void DisableDialogMode()
-    {
-        dialogMode = false;
-    }
+public void EnableDialogMode()
+{
+    dialogMode = true;
+    _previousDialogSelect = false;
+    DialogSelect = false;
+    DialogSelectPressed = false;
+}
+
+public void DisableDialogMode()
+{
+    dialogMode = false;
+    _previousDialogSelect = false;
+    DialogSelect = false;
+    DialogSelectPressed = false;
+}
+
     public enum CurrentInputMethod {MotionControls, Gamepad, OnScreenControls, Keyboard}
 
 }
