@@ -71,9 +71,8 @@ public class LevelStorySequenceController : MonoBehaviour
         StartCompletionForCurrentStep();
     }
 
-
     private void StartCompletionForCurrentStep()
-    {    
+    {
         if (currentStepCompletionStarted) return;
         if (currentStepIndex < 0 || currentStepIndex >= steps.Count) return;
 
@@ -90,11 +89,17 @@ public class LevelStorySequenceController : MonoBehaviour
             case CompletionType.AfterDialogueDuration:
                 StartCoroutine(CompleteAfterTimer(step.completionTimerDuration));
                 break;
+
             case CompletionType.AfterGameplaySignal:
                 subscribedCompletionSignalId = step.completionSignalId;
                 GameplaySignal.Subscribe(subscribedCompletionSignalId, OnCompletionSignalRaised);
                 break;
-        }    
+
+            case CompletionType.AfterDialogDismissal:
+                subscribedCompletionSignalId = SignalId.DialogDismissed;
+                GameplaySignal.Subscribe(subscribedCompletionSignalId, OnCompletionSignalRaised);
+                break;
+        }
     }
 
     private void OnCompletionSignalRaised()
@@ -109,8 +114,8 @@ public class LevelStorySequenceController : MonoBehaviour
 
     private void TryEnterCurrentStep()
     {
-        if (currentStepIndex <0 || currentStepIndex >= steps.Count) return;
-        
+        if (currentStepIndex < 0 || currentStepIndex >= steps.Count) return;
+
         var step = steps[currentStepIndex];
         if (step.runImmediately)
         {

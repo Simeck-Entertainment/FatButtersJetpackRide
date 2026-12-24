@@ -1,0 +1,24 @@
+using UnityEngine;
+
+/// <summary>
+/// Story action that displays a dialog box when the step is entered.
+/// Pair with <see cref="CompletionType.AfterDialogDismissal"/> on the same step
+/// so the story pauses until the player dismisses the dialog.
+/// </summary>
+public class ShowDialogAction : StoryActionBase
+{
+    [Tooltip("Title shown at the top of the dialog (optional).")]
+    [SerializeField] private string title;
+
+    [Tooltip("Speaker name shown above the dialog text (optional).")]
+    [SerializeField] private string speaker;
+
+    [Tooltip("The body text displayed in the dialog.")]
+    [SerializeField, TextArea(3, 10)] private string dialogText = "...";
+
+    public override void Execute(StoryStepContext context)
+    {
+        if (context?.UIManager == null) return;
+        context.UIManager.ShowDialog(title, speaker, dialogText);
+    }
+}

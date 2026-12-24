@@ -7,6 +7,7 @@ public enum SignalId
     ThrustUsed = 1,
     ObjectiveComplete = 2,
     StepComplete = 3,
+    DialogDismissed = 4,
 }
 
 public static class GameplaySignal
@@ -32,4 +33,5 @@ public static class GameplaySignal
         if (signalId == SignalId.None || !Handlers.ContainsKey(signalId)) return;
         Handlers[signalId]?.Invoke();
     }
+    
 }

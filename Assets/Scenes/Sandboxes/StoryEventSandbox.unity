@@ -1304,6 +1304,10 @@ PrefabInstance:
       propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7000739106020178353, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 15
+      objectReference: {fileID: 0}
     - target: {fileID: 7017580111902912625, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -1903,7 +1907,9 @@ GameObject:
   - component: {fileID: 1967606003}
   - component: {fileID: 1967606004}
   - component: {fileID: 1967606006}
-  - component: {fileID: 1967606005}
+  - component: {fileID: 1967606009}
+  - component: {fileID: 1967606008}
+  - component: {fileID: 1967606010}
   - component: {fileID: 1967606007}
   m_Layer: 0
   m_Name: StoryEventSystem
@@ -1945,51 +1951,26 @@ MonoBehaviour:
     completionTimerDuration: 0
     completionSignalId: 3
     actions:
-    - {fileID: 1967606006}
+    - {fileID: 1967606009}
     runImmediately: 0
   - triggerStepIndex: 1
-    completionType: 2
-    completionTimerDuration: 2
+    completionType: 4
+    completionTimerDuration: 0
+    completionSignalId: 4
+    actions:
+    - {fileID: 1967606008}
+    runImmediately: 1
+  - triggerStepIndex: 2
+    completionType: 0
+    completionTimerDuration: 0
     completionSignalId: 3
     actions:
-    - {fileID: 1967606005}
-    runImmediately: 0
-  - triggerStepIndex: 2
-    completionType: 3
-    completionTimerDuration: 3
-    completionSignalId: 1
-    actions: []
-    runImmediately: 1
-  - triggerStepIndex: 0
-    completionType: 0
-    completionTimerDuration: 3
-    completionSignalId: 0
-    actions:
-    - {fileID: 1967606007}
+    - {fileID: 1967606010}
     runImmediately: 0
   currentStepIndex: 0
   player: {fileID: 1428399598}
   uiManager: {fileID: 750659455}
   gameplayBridge: {fileID: 669399220}
---- !u!114 &1967606005
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1967606001}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 55466289eef1ff4478d37930d883d9bc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  title: Tutorial
-  text: Press thrust or tilt the phone to fly
-  useArrowTransform: 1
-  arrowTransform:
-    Position: {x: 0, y: 340, z: 0}
-    Rotation: {x: 0, y: 0, z: 0}
-    Scale: {x: 1, y: 1, z: 1}
 --- !u!114 &1967606006
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2022,6 +2003,45 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   mode: 2
+--- !u!114 &1967606008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967606001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f15d1726b231804448eb222c08f649b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShowDialogAction
+  title: Step1
+  speaker: Butters
+  dialogText: Hi guys
+--- !u!114 &1967606009
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967606001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a05dbeb2d8e8ea41838c0ce414d347a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LockControlsAction
+--- !u!114 &1967606010
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1967606001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9da72392ba24244ea3c38c78930ff5e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UnlockControlsAction
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

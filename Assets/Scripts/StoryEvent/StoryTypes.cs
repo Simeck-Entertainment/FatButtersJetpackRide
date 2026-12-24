@@ -15,5 +15,6 @@ public enum CompletionType
     AfterDialogueDuration,
     AfterTimer,
     AfterGameplaySignal,
+    AfterDialogDismissal,
     Manual
 }

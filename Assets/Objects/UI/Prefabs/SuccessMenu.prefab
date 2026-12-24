@@ -233,6 +233,7 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -533,6 +534,7 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -693,6 +695,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Model: {fileID: 846642556739814167}
   Button: {fileID: 3560351342498546372}
+  shortcutInput:
+    m_Name: Shortcut Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 4c6a906b-fe94-4172-9ea3-8d69d491f27c
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+    m_Priority: 0
 --- !u!114 &3560351342498546372 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4894893835741254505, guid: ba31c8874cc45ec4e9f3f0a3c7f18b90, type: 3}

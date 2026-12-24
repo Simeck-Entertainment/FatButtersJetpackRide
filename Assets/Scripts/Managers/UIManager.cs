@@ -7,12 +7,13 @@ public class UIManager : MonoBehaviour
     [SerializeField] private FailMenuModel failMenu;
     [SerializeField] private SuccessMenuModel successMenu;
     [SerializeField] private InfoModel infoMenu;
+    [SerializeField] private DialogModel dialogMenu;
 
     public FailReason FailReason { get; set; }
 
     private GameplayUIState CurrentState
     {
-        get 
+        get
         {
             return gameplayUI.UIState;
         }
@@ -57,4 +58,26 @@ public class UIManager : MonoBehaviour
     {
         infoMenu.ShowMessage(text, arrowTransform, showArrow);
     }
+
+    /// Shows a modal dialog box with the given content.
+    public void ShowDialog(string title, string speaker, string dialogText)
+    {
+        if (dialogMenu == null)
+        {
+            Debug.LogWarning("UIManager: DialogMenu is not assigned.");
+            return;
+        }
+        dialogMenu.ShowDialog(title, speaker, dialogText);
+    }
+
+
+    /// Hides the currently showing dialog, if any.
+    public void HideDialog()
+    {
+        if (dialogMenu == null) return;
+        dialogMenu.HideDialog();
+    }
+
+    /// True while a dialog is currently being displayed.
+    public bool IsDialogShowing => dialogMenu != null && dialogMenu.ShowingDialog;
 }
