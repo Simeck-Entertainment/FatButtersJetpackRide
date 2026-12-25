@@ -1,3 +1,4 @@
+using Steamworks;
 using UnityEngine;
 
 [CreateAssetMenu(fileName ="NewDialogNoiseLib", menuName ="Fatbutters/Character Dialog Noise Library")] //
@@ -43,6 +44,19 @@ public class CharacterDialogLibrary : ScriptableObject
 [SerializeField] public AudioClip ZERO;
 [SerializeField] public AudioClip AMPERSAND;
 
-
-
+    public AudioClip GetClip(char c)
+    {
+        return char.ToUpperInvariant(c) switch
+        {
+            'A' => A, 'B' => B, 'C' => C, 'D' => D, 'E' => E, 'F' => F,
+            'G' => G, 'H' => H, 'I' => I, 'J' => J, 'K' => K, 'L' => L,
+            'M' => M, 'N' => N, 'O' => O, 'P' => P, 'Q' => Q, 'R' => R,
+            'S' => S, 'T' => T, 'U' => U, 'V' => V, 'W' => W, 'X' => X,
+            'Y' => Y, 'Z' => Z,
+            '1' => ONE, '2' => TWO, '3' => THREE, '4' => FOUR, '5' => FIVE,
+            '6' => SIX, '7' => SEVEN, '8' => EIGHT, '9' => NINE, '0' => ZERO,
+            '&' => AMPERSAND,
+            _ => null   // spaces, punctuation, anything else
+        };
+    }
 }

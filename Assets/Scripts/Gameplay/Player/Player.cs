@@ -36,6 +36,7 @@ public class Player : MonoBehaviour
     [SerializeField] public Rigidbody rb;
     [SerializeField] public InputDriver input;
     [SerializeField] public AudioSource sfx;
+    [Header("grrSfx also used as VO audio source")]
     [SerializeField] public AudioSource grrSfx;
     [SerializeField] public CorgiEffectHolder vfx;
     [SerializeField] public UIManager UI;

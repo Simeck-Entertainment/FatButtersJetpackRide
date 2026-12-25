@@ -1588,6 +1588,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9072917655973988667, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 9124526912956908445, guid: 9411cacd0d64df942bb967dd1f4ade9e, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.20718855
@@ -1984,6 +1988,8 @@ MonoBehaviour:
   dialogText: Hi guys
   GibberishDialogLib: {fileID: 11400000, guid: f28ad2066295f1943b6304640173311f, type: 2}
   voiceClip: {fileID: 0}
+  useGibberishClips: 1
+  clipSpacing: 0.1
 --- !u!114 &1967606009
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2033,9 +2039,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShowDialogAction
   title: Step2
-  dialogText: This is the second box!
+  dialogText: My name is Butters. And Hi guys.
   GibberishDialogLib: {fileID: 11400000, guid: f28ad2066295f1943b6304640173311f, type: 2}
   voiceClip: {fileID: 0}
+  useGibberishClips: 1
+  clipSpacing: 0.1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
