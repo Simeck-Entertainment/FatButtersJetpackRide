@@ -368,27 +368,49 @@ MonoBehaviour:
     completionSignalId: 0
     actions:
     - {fileID: 316364126}
+    - {fileID: 1344377348}
     runImmediately: 1
   - triggerStepIndex: 1
-    completionType: 1
-    completionTimerDuration: 7
-    completionSignalId: 3
+    completionType: 4
+    completionTimerDuration: 0
+    completionSignalId: 4
     actions:
     - {fileID: 2087299400}
-    - {fileID: 770132697}
-    - {fileID: 1094900912}
+    - {fileID: 1588483931}
     runImmediately: 0
   - triggerStepIndex: 2
+    completionType: 2
+    completionTimerDuration: 0
+    completionSignalId: 3
+    actions:
+    - {fileID: 770132697}
+    runImmediately: 1
+  - triggerStepIndex: 3
+    completionType: 4
+    completionTimerDuration: 0
+    completionSignalId: 4
+    actions:
+    - {fileID: 459554761}
+    runImmediately: 1
+  - triggerStepIndex: 4
+    completionType: 2
+    completionTimerDuration: 4
+    completionSignalId: 3
+    actions:
+    - {fileID: 1094900912}
+    runImmediately: 1
+  - triggerStepIndex: 5
     completionType: 0
     completionTimerDuration: 0
     completionSignalId: 3
     actions:
+    - {fileID: 1387699009}
     - {fileID: 2048064948}
     runImmediately: 1
-  - triggerStepIndex: 3
+  - triggerStepIndex: 6
     completionType: 0
     completionTimerDuration: 0
-    completionSignalId: 0
+    completionSignalId: 3
     actions:
     - {fileID: 1387699009}
     - {fileID: 7158513}
@@ -833,6 +855,56 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5d638fdf90e697d408a5999a683b0d67, type: 3}
+--- !u!1 &459554760
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 459554762}
+  - component: {fileID: 459554761}
+  m_Layer: 0
+  m_Name: BearDialog3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &459554761
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 459554760}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f15d1726b231804448eb222c08f649b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShowDialogAction
+  title: BearDialog1
+  dialogText: RUN AWAY!!!!!
+  GibberishDialogLib: {fileID: 11400000, guid: eae91804533f3be478e54666bd36ca73, type: 2}
+  voiceClip: {fileID: 0}
+  useGibberishClips: 1
+  clipSpacing: 0.05
+--- !u!4 &459554762
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 459554760}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1341965130}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &486473817
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1424,6 +1496,50 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   camera: {fileID: 580990226}
   target: {fileID: 606156430}
+--- !u!1 &787015583
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 787015585}
+  - component: {fileID: 787015584}
+  m_Layer: 0
+  m_Name: LockAllControls
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &787015584
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 787015583}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0a05dbeb2d8e8ea41838c0ce414d347a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LockControlsAction
+--- !u!4 &787015585
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 787015583}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1341965130}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &840442848
 GameObject:
   m_ObjectHideFlags: 0
@@ -2490,10 +2606,58 @@ Transform:
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 2087299399}
+  - {fileID: 787015585}
+  - {fileID: 1588483932}
   - {fileID: 770132696}
+  - {fileID: 2036453109}
+  - {fileID: 459554762}
   - {fileID: 1094900911}
   - {fileID: 2048064947}
   m_Father: {fileID: 237095611}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1344377347
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1344377349}
+  - component: {fileID: 1344377348}
+  m_Layer: 0
+  m_Name: LockThruster
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1344377348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1344377347}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14ffc3236ce437e4a93dacba42a82e18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LockThrustAction
+--- !u!4 &1344377349
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1344377347}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1995436626}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1387699007
 GameObject:
@@ -2610,7 +2774,7 @@ GameObject:
   - component: {fileID: 1508180488}
   - component: {fileID: 1508180487}
   m_Layer: 0
-  m_Name: Step2_EnterZone
+  m_Name: Step6_EnterZone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2629,7 +2793,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   controller: {fileID: 93238268}
-  stepIndex: 3
+  stepIndex: 6
 --- !u!65 &1508180488
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2852,6 +3016,56 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ab0e7283c4623bd428f0a90cd9f87800, type: 3}
+--- !u!1 &1588483930
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1588483932}
+  - component: {fileID: 1588483931}
+  m_Layer: 0
+  m_Name: BearDialog1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1588483931
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1588483930}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f15d1726b231804448eb222c08f649b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShowDialogAction
+  title: BearDialog1
+  dialogText: Bear bear bear... build a ting... rawr.
+  GibberishDialogLib: {fileID: 11400000, guid: eae91804533f3be478e54666bd36ca73, type: 2}
+  voiceClip: {fileID: 0}
+  useGibberishClips: 1
+  clipSpacing: 0.05
+--- !u!4 &1588483932
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1588483930}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1341965130}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1915402965
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3043,8 +3257,59 @@ Transform:
   m_LocalScale: {x: 3, y: 3, z: 3}
   m_ConstrainProportionsScale: 1
   m_Children:
+  - {fileID: 1344377349}
   - {fileID: 316364125}
   m_Father: {fileID: 237095611}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2036453107
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2036453109}
+  - component: {fileID: 2036453108}
+  m_Layer: 0
+  m_Name: BearDialog2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2036453108
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2036453107}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f15d1726b231804448eb222c08f649b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShowDialogAction
+  title: BearDialog1
+  dialogText: Oh no, the dawgee!
+  GibberishDialogLib: {fileID: 11400000, guid: eae91804533f3be478e54666bd36ca73, type: 2}
+  voiceClip: {fileID: 0}
+  useGibberishClips: 1
+  clipSpacing: 0.05
+--- !u!4 &2036453109
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2036453107}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1341965130}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2048064946
 GameObject:
@@ -4212,7 +4477,7 @@ GameObject:
   - component: {fileID: 2087299399}
   - component: {fileID: 2087299400}
   m_Layer: 0
-  m_Name: LockPlayerControls
+  m_Name: LockGameplayControls
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4242,9 +4507,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 2087299398}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0a05dbeb2d8e8ea41838c0ce414d347a, type: 3}
+  m_Script: {fileID: 11500000, guid: a5a00e692445a2445951e141f3f30925, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: 
+  m_EditorClassIdentifier: Assembly-CSharp::LockGameplayControlsAction
 --- !u!1 &5105190499888000494
 GameObject:
   m_ObjectHideFlags: 0
