@@ -87,7 +87,7 @@ public class InputDriver : MonoBehaviour
     public bool DialogSelect;
     //Dialog mode edge detection
     [System.NonSerialized] private bool _previousDialogSelect;
-    public bool DialogSelectPressed { get; private set; }
+    public bool TooltipSelectPressed { get; private set; }
 
 
 
@@ -158,7 +158,7 @@ public class InputDriver : MonoBehaviour
         if (dialogMode) //When in dialog mode, we only listen for the thrust control.
         {
             bool newDialogSelect = OSThrustPressed || KBThrustPressed || touchThrust || GPThrustPressed;
-            DialogSelectPressed = newDialogSelect && !_previousDialogSelect; // rising edge — one frame only
+            TooltipSelectPressed = newDialogSelect && !_previousDialogSelect; // rising edge — one frame only
             _previousDialogSelect = newDialogSelect;
             DialogSelect = newDialogSelect;
             return;
@@ -175,6 +175,21 @@ public class InputDriver : MonoBehaviour
         GoBoost = touchBoostTriggered || OSBoostPressed || KBBoostPressed || GPBoostPressed;
     }
 
+private void Update()
+    {
+        if (PauseUtility.IsPaused && dialogMode)
+        {
+            if(KBthrustAction.ReadValue<float>() == 1.0f || FilterTouchInput() || OSthrustAction.ReadValue<float>() == 1.0f || GPThrustAction.ReadValue<float>() > TriggerActivationMinimum)
+            { //if any of the thrust methods are activated
+                DialogSelect = true;
+                TooltipSelectPressed = true;
+            } else
+            {
+                DialogSelect = false;
+                TooltipSelectPressed = false;
+            }
+        }
+    }
     public void EnableInput()
     {
         inputEnabled = true;
@@ -395,7 +410,7 @@ public void EnableDialogMode()
     dialogMode = true;
     _previousDialogSelect = false;
     DialogSelect = false;
-    DialogSelectPressed = false;
+    TooltipSelectPressed = false;
 }
 
 public void DisableDialogMode()
@@ -403,7 +418,7 @@ public void DisableDialogMode()
     dialogMode = false;
     _previousDialogSelect = false;
     DialogSelect = false;
-    DialogSelectPressed = false;
+    TooltipSelectPressed = false;
 }
 
     public enum CurrentInputMethod {MotionControls, Gamepad, OnScreenControls, Keyboard}

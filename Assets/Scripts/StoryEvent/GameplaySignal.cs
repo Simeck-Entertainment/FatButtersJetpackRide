@@ -8,6 +8,7 @@ public enum SignalId
     ObjectiveComplete = 2,
     StepComplete = 3,
     DialogDismissed = 4,
+    TooltipDismissed = 5
 }
 
 public static class GameplaySignal

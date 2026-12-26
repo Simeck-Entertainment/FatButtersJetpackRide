@@ -8,6 +8,7 @@ public class UIManager : MonoBehaviour
     [SerializeField] private SuccessMenuModel successMenu;
     [SerializeField] private InfoModel infoMenu;
     [SerializeField] private DialogModel dialogMenu;
+    [SerializeField] private TooltipModel tooltipMenu;
 
     public FailReason FailReason { get; set; }
 
@@ -80,4 +81,26 @@ public class UIManager : MonoBehaviour
 
     /// True while a dialog is currently being displayed.
     public bool IsDialogShowing => dialogMenu != null && dialogMenu.ShowingDialog;
+
+        /// Shows a modal dialog box with the given content.
+    public void ShowTooltip(string title, string tooltipText)
+    {
+        if (tooltipMenu == null)
+        {
+            Debug.LogWarning("UIManager: DialogMenu is not assigned.");
+            return;
+        }
+        tooltipMenu.ShowTooltip(title, tooltipText);
+    }
+
+
+    /// Hides the currently showing dialog, if any.
+    public void HideTooltip()
+    {
+        if (tooltipMenu == null) return;
+        tooltipMenu.HideTooltip();
+    }
+
+    /// True while a dialog is currently being displayed.
+    public bool IsTooltipShowing => tooltipMenu != null && tooltipMenu.ShowingTooltip;
 }

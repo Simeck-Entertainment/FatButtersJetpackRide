@@ -34,7 +34,7 @@ public class DialogViewModel : ViewModel<DialogModel>
 private void Update()
 {
     if (Model == null || !Model.ShowingDialog) return;
-    if (dismissOnThrust && input != null && input.DialogSelectPressed) // one frame only
+    if (dismissOnThrust && input != null && input.TooltipSelectPressed) // one frame only
     {
         Model.HideDialog();
     }

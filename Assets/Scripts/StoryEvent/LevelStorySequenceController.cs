@@ -99,6 +99,10 @@ public class LevelStorySequenceController : MonoBehaviour
                 subscribedCompletionSignalId = SignalId.DialogDismissed;
                 GameplaySignal.Subscribe(subscribedCompletionSignalId, OnCompletionSignalRaised);
                 break;
+            case CompletionType.AfterTooltipDismissal:
+                subscribedCompletionSignalId = SignalId.TooltipDismissed;
+                GameplaySignal.Subscribe(subscribedCompletionSignalId, OnCompletionSignalRaised);
+                break;
         }
     }
 
