@@ -103,7 +103,12 @@ public class LevelStorySequenceController : MonoBehaviour
                 subscribedCompletionSignalId = SignalId.TooltipDismissed;
                 GameplaySignal.Subscribe(subscribedCompletionSignalId, OnCompletionSignalRaised);
                 break;
+            case CompletionType.AfterEnemiesDefeated:
+                subscribedCompletionSignalId = SignalId.EnemiesDefeated;
+                GameplaySignal.Subscribe(subscribedCompletionSignalId, OnCompletionSignalRaised);
+                break;
         }
+
     }
 
     private void OnCompletionSignalRaised()

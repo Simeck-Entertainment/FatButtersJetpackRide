@@ -11,7 +11,8 @@ public class SBPopState : SBProvokedState
     }
 
     public override void enter(){
-        Player.Instance.AddEnemiesDefeated();
+        screamBubble.SetDefeated();
+        Player.Instance.AddEnemiesDefeated(); //For the demo only
         screamBubble.popped = false;
         screamBubble.rb.linearVelocity = Vector3.zero;
         screamBubble.bubbleAudio.loop = false;

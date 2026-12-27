@@ -8,7 +8,7 @@ public class CBDeadState : CowboyState
 
     }
     public override void enter(){
-        
+        cowboy.SetDefeated();
         base.enter();
     }
 

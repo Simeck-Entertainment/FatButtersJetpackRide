@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
 
-public class RumbaWithKnife : MonoBehaviour{
+public class RumbaWithKnife : DefeatableEnemy {
     //The Rumba with a Knife wanders aimlessly until it detects the player.
     //Then it Chases the player.
     //Once the player gets one hit on it, it gets mad and chases the player faster.

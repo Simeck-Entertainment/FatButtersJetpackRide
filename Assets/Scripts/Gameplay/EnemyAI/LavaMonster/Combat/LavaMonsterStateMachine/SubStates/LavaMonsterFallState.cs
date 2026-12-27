@@ -11,6 +11,7 @@ public class LavaMonsterFallState : LMMovingState
 
     public override void enter()
     {
+        lavaMonster.SetDefeated();
         lavaMonster.anim.Play("FallToDeath");
         base.enter();
     }

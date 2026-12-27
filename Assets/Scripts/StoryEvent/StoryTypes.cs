@@ -17,5 +17,6 @@ public enum CompletionType
     AfterGameplaySignal,
     AfterDialogDismissal,
     AfterTooltipDismissal,
+    AfterEnemiesDefeated,
     Manual
 }

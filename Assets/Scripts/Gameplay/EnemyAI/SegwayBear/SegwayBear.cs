@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class SegwayBear : MonoBehaviour
+public class SegwayBear : DefeatableEnemy
 {
 
     [SerializeField] public SegwayBearStateMachine stateMachine;

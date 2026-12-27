@@ -11,6 +11,7 @@ public class CyborgBunnyDeathState : CyborgBunnyMasterState
     Vector3 BlueRingSizeOffset;
     public override void enter()
     {
+        cyborgBunny.SetDefeated();
         PlayAnim("BunnyDie");
         BlueRingSizeOffset = cyborgBunny.floatationParticles.transform.localScale;
         base.enter();

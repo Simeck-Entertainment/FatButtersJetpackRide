@@ -12,6 +12,7 @@ public class SeBBeatenState : SeBProvokedState
     AudioClip currentClip;
 
     public override void enter(){
+        segwayBear.SetDefeated();
         PlayNewSound();
 
         foreach (ParticleSystem ps in segwayBear.LaserParticles)

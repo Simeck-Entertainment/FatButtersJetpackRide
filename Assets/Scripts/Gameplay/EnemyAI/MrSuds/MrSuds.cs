@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class MrSuds : MonoBehaviour{
+public class MrSuds : DefeatableEnemy{
 
     [Header("Connected level objects")]
     [SerializeField] public Player player;

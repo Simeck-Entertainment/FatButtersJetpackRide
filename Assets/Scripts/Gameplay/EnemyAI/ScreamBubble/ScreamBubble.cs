@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class ScreamBubble : HarmfulObject
+public class ScreamBubble : HarmfulEnemy
 {
     [SerializeField] public ScreamBubbleStateMachine stateMachine;
     [SerializeField] public Rigidbody rb;

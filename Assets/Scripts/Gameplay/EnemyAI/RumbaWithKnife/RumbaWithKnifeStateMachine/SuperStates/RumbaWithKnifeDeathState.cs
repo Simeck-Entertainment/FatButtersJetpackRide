@@ -8,6 +8,7 @@ public class RumbaWithKnifeDeathState : RumbaWithKnifeMasterState{
 
 
     public override void enter(){
+        rumba.SetDefeated();
         base.enter();
     }
 

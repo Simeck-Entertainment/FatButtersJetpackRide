@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Furret : MonoBehaviour
+public class Furret : DefeatableEnemy
 {
     public FurretStateMachine stateMachine;
     public FurretNullState furretNullState { get; set; }

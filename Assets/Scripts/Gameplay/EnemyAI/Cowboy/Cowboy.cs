@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Cowboy : MonoBehaviour
+public class Cowboy : DefeatableEnemy
 {
     public CowboyStateMachine stateMachine;
     public CowboyChaseState cowboyChaseState { get; set;}

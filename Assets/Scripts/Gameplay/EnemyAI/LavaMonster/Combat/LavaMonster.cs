@@ -2,7 +2,7 @@ using Unity.Cinemachine;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-public class LavaMonster : MonoBehaviour
+public class LavaMonster : DefeatableEnemy
 {
     [SerializeField] public LavaMonsterStateMachine stateMachine;
     public LavaMonsterSpawnState lavaMonsterSpawnState { get; set; }

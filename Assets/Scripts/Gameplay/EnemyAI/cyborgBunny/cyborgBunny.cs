@@ -6,7 +6,7 @@ using UnityEngine;
 /*
 Cyborg Bunny's main script.
 */
-public class CyborgBunny : MonoBehaviour
+public class CyborgBunny : DefeatableEnemy
 {
     [System.NonSerialized] public CyborgBunnyStateMachine stateMachine; //This gets set at start.
     [System.NonSerialized] public Player player;
@@ -29,13 +29,13 @@ public class CyborgBunny : MonoBehaviour
     [SerializeField] public GameObject[] lightningPlates;
     [SerializeField] public Transform LineOfSightSourceObj;
     [SerializeField] public float LineOfSightMaxDistance;
-    [SerializeField] public bool defeated;
+    [SerializeField] public bool bunnyDefeated;
     [SerializeField] public float speedMult;
     [SerializeField] public ParticleSystem[] lasers;
     // Start is called before the first frame update
     void Start()
     {
-        defeated = false;
+        bunnyDefeated = false;
         playerSeen = false;
         stateMachine = GetComponent<CyborgBunnyStateMachine>(); //
         cyborgBunnySpawnState = new CyborgBunnySpawnState(this, stateMachine);
@@ -52,7 +52,7 @@ public class CyborgBunny : MonoBehaviour
     // Update is called once per frame
     void FixedUpdate()
     {
-        if (defeated) { stateMachine.changeState(cyborgBunnyDeathState); }
+        if (bunnyDefeated) { stateMachine.changeState(cyborgBunnyDeathState); }
     }
     private void OnCollisionEnter(Collision other)
     {
@@ -63,13 +63,13 @@ public class CyborgBunny : MonoBehaviour
     {
         if (other.gameObject.tag == "Player")
         {
-            defeated = true;
+            bunnyDefeated = true;
         }
     }
     public void MultiplyRabbit()
     {
         //Spawns a new cyborg bunny. Doesn't run if defeated.
-        if (defeated) { return; }
+        if (bunnyDefeated) { return; }
         GameObject newBunny = Instantiate(this.transform.parent.gameObject, newBunnySpawnPoint.transform.position, Quaternion.identity, null);
         newBunny.GetComponentInChildren<CyborgBunny>().transform.localPosition = Vector3.zero;
 
