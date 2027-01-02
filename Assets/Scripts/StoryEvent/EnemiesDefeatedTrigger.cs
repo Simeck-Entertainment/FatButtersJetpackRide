@@ -4,7 +4,7 @@ using UnityEngine.Events;
 public class EnemiesDefeatedTrigger : StoryTriggerBase
 {
     [SerializeField] public DefeatableEnemy[] Enemies;
-    private bool _triggered = false;
+    [SerializeField] private bool _triggered = false;
     private void CheckAllDefeated()
     {
         if (_triggered) return;
@@ -39,7 +39,6 @@ public class EnemiesDefeatedTrigger : StoryTriggerBase
             if (enemy != null)
                 enemy.OnDefeated += CheckAllDefeated;
         }
-        GameplaySignal.Subscribe(SignalId.EnemiesDefeated, CheckAllDefeated);
     }
 
     private void OnDisable()
@@ -50,6 +49,5 @@ public class EnemiesDefeatedTrigger : StoryTriggerBase
             if (enemy != null)
                 enemy.OnDefeated -= CheckAllDefeated;
         }
-        GameplaySignal.Unsubscribe(SignalId.EnemiesDefeated, CheckAllDefeated);
     }
 }

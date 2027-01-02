@@ -164,6 +164,7 @@ MonoBehaviour:
   Enemies:
   - {fileID: 1183388767}
   - {fileID: 365416954}
+  _triggered: 0
 --- !u!4 &475766897
 Transform:
   m_ObjectHideFlags: 0
@@ -1895,15 +1896,19 @@ PrefabInstance:
       objectReference: {fileID: 750659455}
     - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
       propertyPath: steps.Array.size
-      value: 3
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
       propertyPath: steps.Array.data[0].completionType
-      value: 6
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
+      propertyPath: steps.Array.data[0].runImmediately
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
       propertyPath: steps.Array.data[1].completionType
-      value: 5
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
       propertyPath: steps.Array.data[1].runImmediately
@@ -1911,11 +1916,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
       propertyPath: steps.Array.data[2].completionType
-      value: 0
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
       propertyPath: steps.Array.data[2].runImmediately
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
+      propertyPath: steps.Array.data[3].runImmediately
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
+      propertyPath: steps.Array.data[0].triggerStepIndex
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
       propertyPath: steps.Array.data[1].triggerStepIndex
@@ -1923,36 +1936,48 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
       propertyPath: steps.Array.data[2].triggerStepIndex
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
-      propertyPath: steps.Array.data[0].actions.Array.size
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
-      propertyPath: steps.Array.data[0].completionSignalId
-      value: 6
-      objectReference: {fileID: 0}
-    - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
-      propertyPath: steps.Array.data[1].actions.Array.size
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
-      propertyPath: steps.Array.data[1].completionSignalId
-      value: 5
+      propertyPath: steps.Array.data[3].triggerStepIndex
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
-      propertyPath: steps.Array.data[2].actions.Array.size
+      propertyPath: steps.Array.data[0].actions.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
+      propertyPath: steps.Array.data[0].completionSignalId
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
+      propertyPath: steps.Array.data[1].actions.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
+      propertyPath: steps.Array.data[1].completionSignalId
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
+      propertyPath: steps.Array.data[2].actions.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
       propertyPath: steps.Array.data[2].completionSignalId
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
+      propertyPath: steps.Array.data[3].actions.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
+      propertyPath: steps.Array.data[3].completionSignalId
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
       propertyPath: 'steps.Array.data[0].actions.Array.data[0]'
       value: 
-      objectReference: {fileID: 1424021655}
+      objectReference: {fileID: 681987363}
     - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
       propertyPath: 'steps.Array.data[0].actions.Array.data[1]'
       value: 
@@ -1967,6 +1992,14 @@ PrefabInstance:
       objectReference: {fileID: 681987363}
     - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
       propertyPath: 'steps.Array.data[2].actions.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1424021655}
+    - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
+      propertyPath: 'steps.Array.data[2].actions.Array.data[1]'
+      value: 
+      objectReference: {fileID: 681987363}
+    - target: {fileID: 4562465686697983369, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
+      propertyPath: 'steps.Array.data[3].actions.Array.data[0]'
       value: 
       objectReference: {fileID: 540815758}
     - target: {fileID: 6869000681350769015, guid: e907a9a0ee9e20d42ba80d8e02519e29, type: 3}
